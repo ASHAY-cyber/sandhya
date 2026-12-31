@@ -1,0 +1,22 @@
+
+FULL KIT: figure sent, and how often any quarter-hour fell below it (all evenings, two sites weighted equally)
+  17:45 promise    124 kW, missed   2.2%
+  18:45 nominal    165 kW, missed 100.0%
+  18:45 careful    157 kW, missed  91.4%
+  Season, a quarter of the load must go
+  as we published it: true demand and delivery known in advance  28.9 to 21.1 dark hours (27% less) | hours needing extra cuts: 0% without, 0% with
+  live load; delivery known exactly in advance                   29.3 to 21.4 dark hours (27% less) | hours needing extra cuts: 45% without, 38% with
+  live load; counts on the 17:45 promise                         29.3 to 22.1 dark hours (24% less) | hours needing extra cuts: 45% without, 23% with
+  live load; counts on the nominal 18:45 figure                  29.3 to 21.2 dark hours (27% less) | hours needing extra cuts: 45% without, 43% with
+  live load; counts on the careful 18:45 figure                  29.3 to 21.4 dark hours (27% less) | hours needing extra cuts: 45% without, 38% with
+
+TYPICAL LINE: figure sent, and how often any quarter-hour fell below it (all evenings, two sites weighted equally)
+  17:45 promise     94 kW, missed   2.4%
+  18:45 nominal     97 kW, missed  88.7%
+  18:45 careful     94 kW, missed   2.4%
+  Season, a quarter of the load must go
+  as we published it: true demand and delivery known in advance  28.9 to 24.0 dark hours (17% less) | hours needing extra cuts: 0% without, 0% with
+  live load; delivery known exactly in advance                   29.3 to 24.2 dark hours (17% less) | hours needing extra cuts: 45% without, 42% with
+  live load; counts on the 17:45 promise                         29.3 to 24.2 dark hours (17% less) | hours needing extra cuts: 45% without, 42% with
+  live load; counts on the nominal 18:45 figure                  29.3 to 24.2 dark hours (17% less) | hours needing extra cuts: 45% without, 43% with
+  live load; counts on the careful 18:45 figure                  29.3 to 24.2 dark hours (17% less) | hours needing extra cuts: 45% without, 42% with

@@ -1,0 +1,8 @@
+full kit UP frozen files equal the tested setting: True
+full kit BD frozen files equal the tested setting: True
+typical line UP frozen files equal the tested setting: True
+typical line BD frozen files equal the tested setting: True
+typical line, surge 18:00 to 19:00 | 20 W: worst run kWh | 5 kW: worst average: folder 22 0.01, 1.44 | folder 29 0.00, 1.44 | new 0.00, 1.44
+typical line, surge 19:00 to 20:00 | 20 W: worst run kWh | 5 kW: worst average: folder 22 0.01, 0.59 | folder 29 0.01, 0.58 | new 0.01, 0.84
+typical line, surge 18:00 to 20:00 | 20 W: worst run kWh | 5 kW: worst average: folder 22 0.03, 3.51 | folder 29 0.39, 16.59 | new 0.39, 17.02
+typical line, surge 20:00 to 21:00 | 20 W: worst run kWh | 5 kW: worst average: folder 22 0.01, 0.57 | folder 29 0.00, 0.57 | new 0.00, 0.83

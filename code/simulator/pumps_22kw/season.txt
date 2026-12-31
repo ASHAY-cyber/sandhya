@@ -1,0 +1,28 @@
+
+Uttar Pradesh. Without Sandhya: 29.25 dark hours cutting whole lines (45 late cuts), 27.67 cutting single streets (63)
+  typical line as now: every line counted in full            25.60 dark hours (12.5% less than today; 12.5% less than the same cutting without Sandhya) | late cuts  44.9 of 100 hours
+  typical line one group figure                              25.70 dark hours (12.1% less than today; 12.1% less than the same cutting without Sandhya) | late cuts  39.0 of 100 hours
+  typical line group figure, renewed at 19:00 and 20:00      25.70 dark hours (12.1% less than today; 12.1% less than the same cutting without Sandhya) | late cuts  39.4 of 100 hours
+  typical line group figure, battery at the substation       25.16 dark hours (14.0% less than today; 14.0% less than the same cutting without Sandhya) | late cuts  37.3 of 100 hours
+  typical line group figure, streets in turn                 22.91 dark hours (21.7% less than today; 17.2% less than the same cutting without Sandhya) | late cuts  60.1 of 100 hours
+  typical line group figure, streets in turn, renewed        22.89 dark hours (21.7% less than today; 17.3% less than the same cutting without Sandhya) | late cuts  60.2 of 100 hours
+  full kit     as now: every line counted in full            23.79 dark hours (18.7% less than today; 18.7% less than the same cutting without Sandhya) | late cuts  26.5 of 100 hours
+  full kit     one group figure                              24.01 dark hours (17.9% less than today; 17.9% less than the same cutting without Sandhya) | late cuts  22.5 of 100 hours
+  full kit     group figure, renewed at 19:00 and 20:00      23.51 dark hours (19.6% less than today; 19.6% less than the same cutting without Sandhya) | late cuts  32.2 of 100 hours
+  full kit     group figure, battery at the substation       23.58 dark hours (19.4% less than today; 19.4% less than the same cutting without Sandhya) | late cuts  24.9 of 100 hours
+  full kit     group figure, streets in turn                 21.01 dark hours (28.2% less than today; 24.1% less than the same cutting without Sandhya) | late cuts  32.3 of 100 hours
+  full kit     group figure, streets in turn, renewed        20.33 dark hours (30.5% less than today; 26.5% less than the same cutting without Sandhya) | late cuts  49.4 of 100 hours
+
+Bangladesh. Without Sandhya: 25.69 dark hours cutting whole lines (4 late cuts), 24.16 cutting single streets (19)
+  typical line as now: every line counted in full            22.36 dark hours (12.9% less than today; 12.9% less than the same cutting without Sandhya) | late cuts   4.7 of 100 hours
+  typical line one group figure                              22.58 dark hours (12.1% less than today; 12.1% less than the same cutting without Sandhya) | late cuts   2.6 of 100 hours
+  typical line group figure, renewed at 19:00 and 20:00      22.55 dark hours (12.2% less than today; 12.2% less than the same cutting without Sandhya) | late cuts   2.7 of 100 hours
+  typical line group figure, battery at the substation       22.23 dark hours (13.4% less than today; 13.4% less than the same cutting without Sandhya) | late cuts   2.5 of 100 hours
+  typical line group figure, streets in turn                 20.13 dark hours (21.6% less than today; 16.7% less than the same cutting without Sandhya) | late cuts   9.8 of 100 hours
+  typical line group figure, streets in turn, renewed        20.10 dark hours (21.8% less than today; 16.8% less than the same cutting without Sandhya) | late cuts  10.7 of 100 hours
+  full kit     as now: every line counted in full            21.33 dark hours (17.0% less than today; 17.0% less than the same cutting without Sandhya) | late cuts   0.4 of 100 hours
+  full kit     one group figure                              21.63 dark hours (15.8% less than today; 15.8% less than the same cutting without Sandhya) | late cuts   0.2 of 100 hours
+  full kit     group figure, renewed at 19:00 and 20:00      20.84 dark hours (18.9% less than today; 18.9% less than the same cutting without Sandhya) | late cuts   0.7 of 100 hours
+  full kit     group figure, battery at the substation       21.26 dark hours (17.3% less than today; 17.3% less than the same cutting without Sandhya) | late cuts   0.1 of 100 hours
+  full kit     group figure, streets in turn                 18.98 dark hours (26.1% less than today; 21.5% less than the same cutting without Sandhya) | late cuts   0.0 of 100 hours
+  full kit     group figure, streets in turn, renewed        18.10 dark hours (29.5% less than today; 25.1% less than the same cutting without Sandhya) | late cuts   1.8 of 100 hours

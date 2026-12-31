@@ -1,0 +1,18 @@
+                         missed%  kept kW overload%   misses split: surprise breakdown before 21:00 / else line over its limit / else calm evening
+as tested, 90.0%            11.1    229.1      17.4   4.5 / 6.4 / 0.2
+as tested, 87.5%            10.2    224.0      16.8   4.4 / 5.7 / 0.1
+as tested, 85.0%             9.4    218.5      16.3   4.3 / 5.1 / 0.0
+as tested, 82.5%             8.0    212.8      16.0   3.9 / 4.0 / 0.0
+as tested, 80.0%             6.3    206.9      15.8   2.8 / 3.6 / 0.0
+no breakdowns, 90.0%         7.0    230.3      17.3   0.0 / 6.8 / 0.2
+no strain, 90.0%             5.0    236.9       0.0   4.7 / 0.0 / 0.3
+neither, 90.0%               0.3    238.2       0.0   0.0 / 0.0 / 0.3
+evenings with a surprise breakdown before 21:00: 4.8%
+
+main: how far evenings go over the limit with no equipment, from May 2020
+  f7: on 29% of evenings; on those, median 467 kW and 217 kWh, worst tenth above 1192 kW and 1572 kWh. Limit 3872 kW
+  f8: on 24% of evenings; on those, median 415 kW and 159 kWh, worst tenth above 1154 kW and 1219 kWh. Limit 4146 kW
+
+fixed: how far evenings go over the limit with no equipment, from May 2020
+  f7: on 64% of evenings; on those, median 1592 kW and 2705 kWh, worst tenth above 3208 kW and 8311 kWh. Limit 4086 kW
+  f8: on 14% of evenings; on those, median 612 kW and 484 kWh, worst tenth above 1234 kW and 1756 kWh. Limit 6102 kW

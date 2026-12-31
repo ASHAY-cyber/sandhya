@@ -1,0 +1,23 @@
+Uttar Pradesh, a quarter of the load, 60 evenings a year paid for. Nothing: 29.25 dark hours. Grid battery INR 2,616 per kW a year with support, 4,644 without; 12% charging loss at INR 6.42 a unit, 60 evenings
+
+Typical line, whole lines cut (the submission)                             INR  14.0 a home a month | 25.60 dark hours,  12% less | INR   46 a year per dark hour avoided a year 
+Full kit, whole lines cut (the submission)                                 INR  18.3 a home a month | 23.79 dark hours,  19% less | INR   40 a year per dark hour avoided a year 
+Pump timers alone                                                          INR   1.7 a home a month | 28.64 dark hours,   2% less | INR   33 a year per dark hour avoided a year 
+Street switches alone, no Sandhya *                                        INR   3.7 a home a month | 27.67 dark hours,   5% less | INR   28 a year per dark hour avoided a year 
+Pump timers + street switches *                                            INR   5.4 a home a month | 26.82 dark hours,   8% less | INR   27 a year per dark hour avoided a year 
+Typical line + street switches *                                           INR  15.7 a home a month | 22.91 dark hours,  22% less | INR   30 a year per dark hour avoided a year 
+Full kit + street switches *                                               INR  20.0 a home a month | 21.01 dark hours,  28% less | INR   29 a year per dark hour avoided a year 
+
+The typical line's money, INR 14.0, on a battery at the substation, with support
+  all of it on the battery: 292 kW a line                                  INR  14.0 a home a month | 17.52 dark hours,  40% less | INR   14 a year per dark hour avoided a year 
+  switches, rest on the battery *: 256 kW a line                           INR  14.0 a home a month | 17.51 dark hours,  40% less | INR   14 a year per dark hour avoided a year 
+  timers + switches, rest on the battery *: 220 kW a line                  INR  14.0 a home a month | 18.09 dark hours,  38% less | INR   15 a year per dark hour avoided a year 
+  to remove 50%: timers + switches + 308 kW a line *                       INR  18.2 a home a month | 14.61 dark hours,  50% less | INR   15 a year per dark hour avoided a year | 9.8 MW for 32 lines
+  to remove 90%: timers + switches + 603 kW a line *                       INR  32.1 a home a month |  2.90 dark hours,  90% less | INR   15 a year per dark hour avoided a year | 19.3 MW for 32 lines
+
+The typical line's money, INR 14.0, on a battery at the substation, without support
+  all of it on the battery: 167 kW a line                                  INR  14.0 a home a month | 22.53 dark hours,  23% less | INR   25 a year per dark hour avoided a year 
+  switches, rest on the battery *: 147 kW a line                           INR  14.0 a home a month | 21.85 dark hours,  25% less | INR   23 a year per dark hour avoided a year 
+  timers + switches, rest on the battery *: 126 kW a line                  INR  14.0 a home a month | 21.82 dark hours,  25% less | INR   23 a year per dark hour avoided a year 
+  to remove 50%: timers + switches + 308 kW a line *                       INR  29.0 a home a month | 14.61 dark hours,  50% less | INR   24 a year per dark hour avoided a year | 9.8 MW for 32 lines
+  to remove 90%: timers + switches + 603 kW a line *                       INR  53.4 a home a month |  2.90 dark hours,  90% less | INR   24 a year per dark hour avoided a year | 19.3 MW for 32 lines

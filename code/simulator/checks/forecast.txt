@@ -1,0 +1,12 @@
+saved arrays: ['main|f7|day', 'main|f7|truth', 'main|f7|rule|70', 'main|f7|rule|74', 'main|f8|day', 'main|f8|truth', 'main|f8|rule|70', 'main|f8|rule|74', 'pooled|f9|day', 'pooled|f9|truth', 'pooled|f9|rule|70', 'pooled|f9|rule|74']
+Bareilly ['day', 'truth', 'rule|70', 'rule|74', 'Z', 'C', 'AI|70']
+  AI|70    later evenings 492 | mean error 18:00-24:00 347 kW, 19:00-21:00 349 kW | average load 2671, 19:00-21:00 2606
+  rule|70  later evenings 492 | mean error 18:00-24:00 434 kW, 19:00-21:00 457 kW | average load 2671, 19:00-21:00 2606
+  stressed evenings 61: AI forecast minus demand, 19:00-21:00, on average -181 kW
+Mathura ['day', 'truth', 'rule|70', 'rule|74', 'Z', 'C', 'AI|70']
+  AI|70    later evenings 176 | mean error 18:00-24:00 373 kW, 19:00-21:00 403 kW | average load 2442, 19:00-21:00 2471
+  rule|70  later evenings 176 | mean error 18:00-24:00 445 kW, 19:00-21:00 492 kW | average load 2442, 19:00-21:00 2471
+  stressed evenings 16: AI forecast minus demand, 19:00-21:00, on average -552 kW
+Help keeps the line under its limit 2021-04-15 quarter-hours 19:00 to 21:00
+ demand   [2555. 2529. 2665. 3156. 3382. 3607. 3977. 4031.]
+ forecast [2661. 2636. 2966. 3140. 3072. 3175. 3038. 2944.]

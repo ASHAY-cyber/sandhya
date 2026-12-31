@@ -1,0 +1,4 @@
+full kit UP: dark hours 23.59 now, 23.56 with the margin (-0.03) | gauges 5% high: 23.64, 23.60
+full kit BD: dark hours 20.98 now, 20.98 with the margin (-0.00) | gauges 5% high: 20.98, 20.98
+typical line UP: dark hours 25.18 now, 25.48 with the margin (+0.30) | gauges 5% high: 25.22, 25.51
+typical line BD: dark hours 22.05 now, 22.32 with the margin (+0.26) | gauges 5% high: 22.11, 22.33

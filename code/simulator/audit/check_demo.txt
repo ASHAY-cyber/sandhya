@@ -1,0 +1,4 @@
+most any line gives beyond what its stores held: raw runs -0.0000000 kWh, rounded page 0.0009453 kWh
+typical: page = fresh runs. Missed with this many random extra stops at 19:30: 0: 0%, 1: 0%, 2: 0%, 3: 0%, 4: 13%, 5: 80%, 6: 97%, 8: 100%, 12: 100%
+most any line gives beyond what its stores held: raw runs -8.4000000 kWh, rounded page -8.3999635 kWh
+full: page = fresh runs. Missed with this many random extra stops at 19:30: 0: 0%, 1: 0%, 2: 0%, 3: 0%, 4: 0%, 5: 0%, 6: 0%, 8: 0%, 12: 0%

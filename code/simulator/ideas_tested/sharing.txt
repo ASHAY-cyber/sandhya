@@ -1,0 +1,10 @@
+1. Six Bangladesh lines, 439 shared dates, 177 with any overload. On those dates the number of lines over their limit together: 1 lines 98, 2 lines 44, 3 lines 7, 4 lines 16, 5 lines 5, 6 lines 7
+   overload with no battery: 108184 kWh in all. Separate batteries remove 15576, leaving 92608
+   links 25 kW        : remove 20669 kWh, +33% on separate batteries (later dates +41%); overload left -5% | link to the worst line lost: +17%
+   links 50 kW        : remove 23709 kWh, +52% on separate batteries (later dates +75%); overload left -9% | link to the worst line lost: +23%
+   links 100 kW       : remove 26938 kWh, +73% on separate batteries (later dates +117%); overload left -12% | link to the worst line lost: +28%
+   links without limit: remove 29236 kWh, +88% on separate batteries (later dates +145%); overload left -15% | link to the worst line lost: +30%
+
+2. State-wide shortage, Uttar Pradesh, a quarter of usual load must go. Battery on a cut line: lost, as now, or still usable by the lines that stay on (upper limit)
+   full kit: dark hours 23.52 from fair.py, 23.52 here, 23.11 if every battery is always usable (-0.41)
+   typical line: dark hours 25.19 from fair.py, 25.19 here, 24.67 if every battery is always usable (-0.52)

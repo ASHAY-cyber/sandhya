@@ -1,0 +1,25 @@
+full kit     UP line     pumps  34.0 kW | promise  116.4 | missed %: nothing 2.08, battery stops 18:45 65.9, 20:00 56.2, 20:45 55.1, towers 18:45 90.5, 20:00 88.3
+full kit     UP line     pumps  22.3 kW | promise  116.4 | missed %: nothing 2.08, battery stops 18:45 65.9, 20:00 56.3, 20:45 55.0, towers 18:45 90.5, 20:00 88.3
+full kit     UP shortage pumps  34.0 kW | promise  123.8 | missed %: nothing 2.33, battery stops 18:45 78.6, 20:00 75.7, 20:45 67.7, towers 18:45 96.7, 20:00 96.9
+full kit     UP shortage pumps  22.3 kW | promise  123.8 | missed %: nothing 2.33, battery stops 18:45 78.6, 20:00 75.7, 20:45 67.7, towers 18:45 96.7, 20:00 96.9
+full kit     BD line     pumps  34.0 kW | promise  121.1 | missed %: nothing 2.23, battery stops 18:45 77.0, 20:00 65.9, 20:45 65.8, towers 18:45 93.5, 20:00 91.2
+full kit     BD line     pumps  22.3 kW | promise  121.1 | missed %: nothing 2.22, battery stops 18:45 77.0, 20:00 65.8, 20:45 65.8, towers 18:45 93.5, 20:00 91.2
+full kit     BD shortage pumps  34.0 kW | promise  125.3 | missed %: nothing 2.28, battery stops 18:45 83.7, 20:00 83.4, 20:45 80.0, towers 18:45 97.0, 20:00 97.2
+full kit     BD shortage pumps  22.3 kW | promise  125.3 | missed %: nothing 2.28, battery stops 18:45 83.7, 20:00 83.4, 20:45 80.0, towers 18:45 97.0, 20:00 97.2
+typical line UP line     pumps  34.0 kW | promise   46.0 | missed %: nothing 1.67, battery stops 18:45 57.7, 20:00 49.8, 20:45 49.6, towers 18:45 64.7, 20:00 54.9
+typical line UP line     pumps  22.3 kW | promise   46.0 | missed %: nothing 1.61, battery stops 18:45 57.6, 20:00 49.6, 20:45 49.7, towers 18:45 64.7, 20:00 54.9
+typical line UP shortage pumps  34.0 kW | promise   94.7 | missed %: nothing 2.71, battery stops 18:45 97.8, 20:00 97.8, 20:45 97.8, towers 18:45 97.4, 20:00 97.4
+typical line UP shortage pumps  22.3 kW | promise   94.7 | missed %: nothing 2.71, battery stops 18:45 97.8, 20:00 97.8, 20:45 97.8, towers 18:45 97.4, 20:00 97.4
+typical line BD line     pumps  34.0 kW | promise   48.9 | missed %: nothing 1.94, battery stops 18:45 69.4, 20:00 57.7, 20:45 58.1, towers 18:45 77.0, 20:00 65.0
+typical line BD line     pumps  22.3 kW | promise   48.9 | missed %: nothing 1.96, battery stops 18:45 69.4, 20:00 57.9, 20:45 58.1, towers 18:45 77.0, 20:00 65.1
+typical line BD shortage pumps  34.0 kW | promise   94.4 | missed %: nothing 2.45, battery stops 18:45 97.7, 20:00 97.7, 20:45 97.7, towers 18:45 97.6, 20:00 97.6
+typical line BD shortage pumps  22.3 kW | promise   94.4 | missed %: nothing 2.45, battery stops 18:45 97.7, 20:00 97.7, 20:45 97.7, towers 18:45 97.6, 20:00 97.6
+
+32 lines, typical line UP pumps  34.0 kW | margin 7.3% | one more machine stops, worst case missed 0.22%
+32 lines, typical line UP pumps  22.3 kW | margin 7.3% | one more machine stops, worst case missed 0.22%
+32 lines, typical line BD pumps  34.0 kW | margin 7.3% | one more machine stops, worst case missed 0.22%
+32 lines, typical line BD pumps  22.3 kW | margin 7.3% | one more machine stops, worst case missed 0.22%
+32 lines, full kit     UP pumps  34.0 kW | margin 5.4% | one more machine stops, worst case missed 0.00%
+32 lines, full kit     UP pumps  22.3 kW | margin 5.4% | one more machine stops, worst case missed 0.00%
+32 lines, full kit     BD pumps  34.0 kW | margin 5.4% | one more machine stops, worst case missed 0.00%
+32 lines, full kit     BD pumps  22.3 kW | margin 5.4% | one more machine stops, worst case missed 0.00%

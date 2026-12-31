@@ -1,0 +1,34 @@
+60 DRAWS, typical line: refused % all, stressed, by line | lent at 19:00 | kW all | over % all, stressed
+UP as now                              | 0.945 1.124 | by line, stressed 1.17 1.07 | 1.44 | 47.60 | 21.116 90.093 | parts of the day, stressed: 0.22 0.00 0.17 0.62 0.11
+UP one more kept, morning 0            | 0.398 0.528 | by line, stressed 0.49 0.57 | 0.65 | 45.90 | 21.121 90.113 | parts of the day, stressed: 0.24 0.01 0.08 0.18 0.02
+UP one more kept, morning 3            | 0.297 0.441 | by line, stressed 0.54 0.34 | 0.65 | 45.90 | 21.121 90.113 | parts of the day, stressed: 0.14 0.01 0.08 0.20 0.02
+UP one more kept, morning 4            | 0.244 0.356 | by line, stressed 0.42 0.29 | 0.65 | 45.90 | 21.116 90.093 | parts of the day, stressed: 0.10 0.00 0.07 0.15 0.03
+UP shortage mode, one more, morning 3  | 0.297 0.441 | by line, stressed 0.54 0.34 | 0.65 | 93.61 | 21.740 89.113 | parts of the day, stressed: 0.14 0.01 0.08 0.20 0.02
+UP shortage mode, one more, morning 4  | 0.244 0.356 | by line, stressed 0.42 0.29 | 0.65 | 93.61 | 21.740 89.113 | parts of the day, stressed: 0.10 0.00 0.07 0.15 0.03
+BD as now                              | 0.965 1.201 | by line, stressed 1.10 1.13 1.41 1.07 1.30 1.19 | 1.47 | 49.68 | 13.793 83.581 | parts of the day, stressed: 0.23 0.02 0.21 0.64 0.11
+BD one more kept, morning 0            | 0.398 0.503 | by line, stressed 0.47 0.45 0.58 0.42 0.55 0.55 | 0.67 | 47.98 | 13.809 83.714 | parts of the day, stressed: 0.21 0.01 0.07 0.16 0.05
+BD one more kept, morning 3            | 0.304 0.433 | by line, stressed 0.44 0.44 0.55 0.31 0.45 0.41 | 0.67 | 47.98 | 13.811 83.741 | parts of the day, stressed: 0.12 0.01 0.09 0.15 0.05
+BD one more kept, morning 4            | 0.268 0.404 | by line, stressed 0.37 0.35 0.55 0.34 0.40 0.41 | 0.67 | 47.97 | 13.812 83.752 | parts of the day, stressed: 0.10 0.01 0.09 0.16 0.05
+BD shortage mode, one more, morning 3  | 0.304 0.433 | by line, stressed 0.44 0.44 0.55 0.31 0.45 0.41 | 0.67 | 93.60 | 18.093 93.085 | parts of the day, stressed: 0.12 0.01 0.09 0.15 0.05
+BD shortage mode, one more, morning 4  | 0.268 0.404 | by line, stressed 0.37 0.35 0.55 0.34 0.40 0.41 | 0.67 | 93.60 | 18.093 93.088 | parts of the day, stressed: 0.10 0.01 0.09 0.16 0.05
+
+FIVE PACKS, still 6 drivers
+UP 5 packs, as now                     | 0.627 0.723 | by line, stressed 0.79 0.65 | 2.34 | 49.39 | 21.116 90.093 | parts of the day, stressed: 0.00 0.00 0.19 0.45 0.08
+UP 5 packs, morning 3                  | 0.613 0.694 | by line, stressed 0.79 0.60 | 2.34 | 49.39 | 21.116 90.093 | parts of the day, stressed: 0.00 0.00 0.19 0.44 0.07
+UP 5 packs, one more kept, morning 3   | 0.062 0.080 | by line, stressed 0.11 0.05 | 1.44 | 47.58 | 21.116 90.093 | parts of the day, stressed: 0.00 0.00 0.01 0.06 0.00
+BD 5 packs, as now                     | 0.645 0.793 | by line, stressed 0.76 0.62 1.01 0.72 0.80 0.84 | 2.39 | 51.52 | 13.744 83.246 | parts of the day, stressed: 0.00 0.00 0.16 0.54 0.10
+BD 5 packs, morning 3                  | 0.636 0.783 | by line, stressed 0.76 0.59 1.03 0.74 0.75 0.82 | 2.39 | 51.51 | 13.744 83.246 | parts of the day, stressed: 0.00 0.00 0.16 0.53 0.09
+BD 5 packs, one more kept, morning 3   | 0.049 0.075 | by line, stressed 0.02 0.06 0.11 0.10 0.09 0.07 | 1.47 | 49.68 | 13.786 83.547 | parts of the day, stressed: 0.01 0.00 0.01 0.04 0.02
+
+FULL KIT must not change
+UP identical: [True, True, True, True]
+BD identical: [True, True, True, True]
+
+SIZES IN BETWEEN, draws 200-205: refused % all, stressed
+ 4 packs | UP shelf 3: 0.50 0.50 ; shelf 4: 0.33 0.42 | BD shelf 3: 0.29 0.30 ; shelf 4: 0.25 0.33 |
+ 6 packs | UP shelf 3: 0.17 0.23 ; shelf 4: 0.16 0.20 | BD shelf 3: 0.10 0.12 ; shelf 4: 0.10 0.12 |
+ 8 packs | UP shelf 3: 0.06 0.12 ; shelf 4: 0.06 0.12 | BD shelf 3: 0.08 0.14 ; shelf 4: 0.08 0.14 |
+10 packs | UP shelf 3: 0.08 0.08 ; shelf 4: 0.08 0.08 | BD shelf 3: 0.07 0.11 ; shelf 4: 0.07 0.12 |
+12 packs | UP shelf 3: 0.06 0.06 ; shelf 4: 0.06 0.06 | BD shelf 3: 0.07 0.14 ; shelf 4: 0.07 0.14 |
+16 packs | UP shelf 3: 0.09 0.12 ; shelf 4: 0.09 0.12 | BD shelf 3: 0.07 0.13 ; shelf 4: 0.07 0.13 |
+20 packs | UP shelf 3: 0.21 0.29 ; shelf 4: 0.21 0.29 | BD shelf 3: 0.19 0.30 ; shelf 4: 0.19 0.30 |

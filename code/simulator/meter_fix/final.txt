@@ -1,0 +1,89 @@
+Later dates, frozen controller, run once. These dates were studied before: a check, not a blind test.
+THE EVENING FOLDER 28 FOUND: Bareilly record, 29 April 2020, 129.99 kW needed from 18:00 to 19:00, 12 draws. kWh over the limit: worst run, average | promises missed
+meter wrong by 0 W, one way                                 folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 20 W, one way                                folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 20 W, one way, running total too             folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 20 W, low then high                          folder 22 0.00 0.00 100% | folder 26 97.49 93.87 17% | new controller 0.00 0.00 100%
+meter wrong by 20 W, low then high, running total too       folder 22 0.01 0.01 100% | folder 26 97.50 93.87 17% | new controller 0.00 0.00 100%
+meter wrong by 20 W, random                                 folder 22 0.00 0.00 100% | folder 26 91.00 88.47 17% | new controller 0.00 0.00 100%
+meter wrong by 20 W, random, running total too              folder 22 0.00 0.00 100% | folder 26 91.00 88.47 17% | new controller 0.00 0.00 100%
+meter wrong by 100 W, one way                               folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 100 W, one way, running total too            folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 100 W, low then high                         folder 22 0.01 0.01 100% | folder 26 97.50 93.87 17% | new controller 0.01 0.01 100%
+meter wrong by 100 W, low then high, running total too      folder 22 0.03 0.03 100% | folder 26 97.52 93.88 17% | new controller 0.02 0.02 100%
+meter wrong by 100 W, random                                folder 22 0.03 0.03 100% | folder 26 91.01 88.48 17% | new controller 0.02 0.02 100%
+meter wrong by 100 W, random, running total too             folder 22 0.02 0.02 100% | folder 26 91.01 88.48 17% | new controller 0.02 0.02 100%
+meter wrong by 1000 W, one way                              folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 1000 W, one way, running total too           folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 1000 W, low then high                        folder 22 0.11 0.11 100% | folder 26 97.60 93.57 17% | new controller 0.11 0.11 100%
+meter wrong by 1000 W, low then high, running total too     folder 22 0.25 0.25 100% | folder 26 97.74 93.60 17% | new controller 0.25 0.25 100%
+meter wrong by 1000 W, random                               folder 22 0.32 0.32 100% | folder 26 91.13 88.33 17% | new controller 0.31 0.31 100%
+meter wrong by 1000 W, random, running total too            folder 22 0.28 0.28 100% | folder 26 91.13 88.33 17% | new controller 0.27 0.27 100%
+meter wrong by 5000 W, one way                              folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 5000 W, one way, running total too           folder 22 0.00 0.00 100% | folder 26 0.00 0.00 100% | new controller 0.00 0.00 100%
+meter wrong by 5000 W, low then high                        folder 22 0.54 0.54 100% | folder 26 98.03 93.34 8% | new controller 0.54 0.54 100%
+meter wrong by 5000 W, low then high, running total too     folder 22 1.25 1.25 100% | folder 26 98.74 93.47 8% | new controller 1.25 1.25 100%
+meter wrong by 5000 W, random                               folder 22 1.62 1.62 100% | folder 26 91.66 88.89 8% | new controller 1.61 1.61 100%
+meter wrong by 5000 W, random, running total too            folder 22 1.42 1.42 100% | folder 26 91.66 88.89 8% | new controller 1.42 1.42 100%
+
+FULL KIT, surge 18:00 to 19:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.01    0.00 |    1.48    1.84 |    0.00  passes  129.99/None s0t1
+folder 26            97.50   45.19 |   45.96   98.74 |   45.70  FAILS  129.99/None s1t1
+new controller        0.00    0.00 |    1.47    1.83 |    0.00  passes  129.99/None s0t1
+
+FULL KIT, surge 19:00 to 20:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.01    0.00 |    0.36   13.70 |    0.00  passes  170/None s2t1
+folder 26             0.05    0.00 |    0.51   28.03 |    2.34  passes  170/None s0t1
+new controller        0.05    0.00 |    0.56   20.85 |    2.16  passes  190/240 s0t0
+
+FULL KIT, surge 18:00 to 20:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.03    0.01 |    2.10   20.50 |    0.00  passes  125/None s0t1
+folder 26            97.50   44.04 |   45.15   98.74 |   74.47  FAILS  129.99/None s1t1
+new controller        0.51    0.02 |    4.12   50.59 |   32.49  passes  125/240 s0t1
+
+FULL KIT, surge 20:00 to 21:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.01    0.00 |    0.41   12.00 |    0.00  passes  170/None s2t1
+folder 26             0.01    0.00 |    0.43   12.66 |    0.06  passes  170/None s2t1
+new controller        0.01    0.00 |    0.43   12.00 |    0.03  passes  220/None s0t0
+
+TYPICAL LINE, surge 18:00 to 19:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.01    0.01 |    1.48    1.84 |    0.00  passes  105/None s2t1
+folder 26            24.52   10.44 |   11.09   24.73 |   10.46  FAILS  105/None s1t1
+new controller        0.00    0.00 |    1.48    1.84 |    0.00  passes  75/None s1t1
+
+TYPICAL LINE, surge 19:00 to 20:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.01    0.00 |    0.61    1.29 |    0.00  passes  105/None s2t1
+folder 26             0.01    0.00 |    0.62    2.13 |    0.04  passes  105/None s2t1
+new controller        0.01    0.00 |    0.61    1.29 |    0.03  passes  85/None s0t0
+
+TYPICAL LINE, surge 18:00 to 20:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.03    0.01 |    4.07   13.50 |    0.00  passes  85/None s0t1
+folder 26            60.86   22.17 |   36.06   65.13 |   40.65  FAILS  105/None s1t1
+new controller        0.47    0.07 |   17.00   31.28 |   27.65  FAILS  113/None s0t1
+
+TYPICAL LINE, surge 20:00 to 21:00, extra kWh over the limit | 20 W: worst run, worst average | 5 kW: worst average, worst run | perfect meter, above folder 22
+folder 22             0.01    0.00 |    0.61    3.90 |    0.00  passes  105/None s2t1
+folder 26             0.01    0.00 |    0.62    3.90 |    0.02  passes  105/None s2t1
+new controller        0.00    0.00 |    0.62    3.90 |    0.02  passes  105/None s2t1
+
+ORDINARY UP, full kit, draws 1400-1411 | stressed: missed% kW over% kWh owed +10kWh% | all: missed% over%
+folder 22           22.57   84.69   90.25   774.96   2.91   0.00 |   3.89   22.236  passes
+folder 26            1.27   88.40   90.25   777.71   0.60  11.22 |   1.84   22.236  passes
+new controller       1.27   88.40   90.25   777.72   0.60  11.22 |   1.91   22.236  passes
+
+ORDINARY BD, full kit, draws 1400-1411 | stressed: missed% kW over% kWh owed +10kWh% | all: missed% over%
+folder 22           11.68   98.04   63.60   397.78   2.11   0.00 |   2.66    5.909  passes
+folder 26            2.10  101.59   63.57   397.96   0.48   1.54 |   2.13    5.906  passes
+new controller       2.62  101.58   63.57   397.95   0.51   1.46 |   2.17    5.906  passes
+
+ORDINARY UP, typical line, draws 1400-1411 | stressed: missed% kW over% kWh owed +10kWh% | all: missed% over%
+folder 22           16.08   25.13   96.38   851.72   0.64   0.00 |   2.74   24.440  passes
+folder 26            0.93   32.20   96.38   853.67   0.16   9.90 |   1.46   24.440  refused <= 0.5%; refusals, stressed
+new controller       1.41   32.20   96.38   853.67   0.17   9.90 |   1.52   24.440  refused <= 0.5%; refusals, stressed
+
+ORDINARY BD, typical line, draws 1400-1411 | stressed: missed% kW over% kWh owed +10kWh% | all: missed% over%
+folder 22           13.09   34.10   72.99   514.91   0.92   0.00 |   2.40    7.717  passes
+folder 26            2.14   39.36   72.99   515.46   0.18   2.78 |   1.81    7.717  refused <= 0.5%; refusals, stressed
+new controller       2.82   39.34   72.99   515.42   0.23   2.65 |   1.87    7.717  refused <= 0.5%; refusals, stressed
+
+NOT EVERY MARK PASSED

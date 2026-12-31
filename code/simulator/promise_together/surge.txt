@@ -1,0 +1,4 @@
+full kit, UP: missed % with the surge on 0, 1, 2, 4, 8, 16, 32 of 32 lines: 0.0, 0.0, 0.2, 64.1, 81.9, 87.2, 91.8
+full kit, BD: missed % with the surge on 0, 1, 2, 4, 8, 16, 32 of 32 lines: 0.0, 0.2, 1.1, 74.0, 96.7, 99.5, 100.0
+typical line, UP: missed % with the surge on 0, 1, 2, 4, 8, 16, 32 of 32 lines: 0.0, 0.0, 0.0, 8.8, 63.5, 71.3, 76.8
+typical line, BD: missed % with the surge on 0, 1, 2, 4, 8, 16, 32 of 32 lines: 0.0, 0.0, 0.0, 23.8, 86.5, 94.6, 99.9

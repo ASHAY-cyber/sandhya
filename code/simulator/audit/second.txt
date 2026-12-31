@@ -1,0 +1,13 @@
+200,000 groups of 32 typical lines, margin 7.3%
+no extra stop: summed figures missed 55.385% (+-0.218), group figure 0.112% (+-0.015)
+battery stops 20:45: summed figures missed 100.000% (+-0.000), group figure 0.782% (+-0.039), so 128 times fewer
+towers and coolers stop 20:45: summed figures missed 100.000% (+-0.000), group figure 0.813% (+-0.039), so 123 times fewer
+towers and coolers stop 19:00: summed figures missed 100.000% (+-0.000), group figure 0.825% (+-0.040), so 121 times fewer
+By counting: chance of 4 or more of the other 63 machines also stopping before 21:00 = 0.810%. Fewer than that can never break the figure.
+
+If the real odds differ from what the margin assumes (one more machine always stopping at 20:45):
+  failures 1 times as common: missed 0.811% (+-0.039) with the margin as it is; 0.795% (+-0.039) once the margin is reset (4 machines, 7%)
+  failures 2 times as common: missed 7.341% (+-0.114) with the margin as it is; 0.424% (+-0.028) once the margin is reset (6 machines, 11%)
+  failures 4 times as common: missed 38.758% (+-0.214) with the margin as it is; 0.240% (+-0.021) once the margin is reset (9 machines, 18%)
+  failures 8 times as common: missed 88.670% (+-0.139) with the margin as it is; 0.384% (+-0.027) once the margin is reset (13 machines, 29%)
+  half of all batteries stop together on 1 evening in 100: missed 1.801% (+-0.058)

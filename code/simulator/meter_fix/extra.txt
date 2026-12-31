@@ -1,0 +1,12 @@
+full kit     100 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 46% 2 | folder 26 45% 3 | new 46% 2
+full kit     115 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 48% 3 | folder 26 47% 4 | new 48% 3
+full kit     125 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 51% 4 | folder 26 50% 5 | new 51% 4
+full kit     129.99 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 51% 4 | folder 26 50% 5 | new 52% 4
+full kit     135 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 51% 9 | folder 26 6% 50 | new 52% 9
+full kit     150 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 51% 24 | folder 26 7% 64 | new 51% 24
+full kit     170 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 51% 44 | folder 26 6% 84 | new 51% 44
+typical line 60 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 2% 0 | folder 26 2% 1 | new 3% 0
+typical line 85 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 19% 2 | folder 26 19% 2 | new 20% 2
+typical line 105 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 36% 3 | folder 26 36% 3 | new 37% 3
+typical line 113 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 36% 11 | folder 26 4% 20 | new 37% 11
+typical line 130 kW needed 18:00-19:00 | promises missed %, kWh over: folder 22 36% 28 | folder 26 4% 37 | new 37% 28

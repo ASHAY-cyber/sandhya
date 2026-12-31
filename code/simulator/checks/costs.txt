@@ -1,0 +1,18 @@
+60 evenings a year. Dark hours: 150 simulated seasons, a quarter of the load must go, all 32 lines equipped
+
+step 1, pump timers        29.3 to 28.7 dark hours | buy INR 6.0 lakh a line | INR 1.7 a home a month, 20 a year | INR 4,882 per kW a year (kW rounded) | INR 34 a home for each dark hour avoided (hours rounded) | 32 lines: INR 1.9 crore
+typical line, no battery   29.3 to 26.9 dark hours | buy INR 15.1 lakh a line | INR 7.7 a home a month, 93 a year | INR 6,278 per kW a year (kW rounded) | INR 39 a home for each dark hour avoided (hours rounded) | 32 lines: INR 4.8 crore
+typical line               29.3 to 25.6 dark hours | buy INR 28.4 lakh a line | INR 14.0 a home a month, 168 a year | INR 7,093 per kW a year (kW rounded) | INR 46 a home for each dark hour avoided (hours rounded) | 32 lines: INR 9.1 crore
+step 2, no battery         29.3 to 25.4 dark hours | buy INR 21.2 lakh a line | INR 12.0 a home a month, 144 a year | INR 5,044 per kW a year (kW rounded) | INR 37 a home for each dark hour avoided (hours rounded) | 32 lines: INR 6.8 crore
+full kit                   29.3 to 23.9 dark hours | buy INR 34.5 lakh a line | INR 18.3 a home a month, 220 a year | INR 5,954 per kW a year (kW rounded) | INR 41 a home for each dark hour avoided (hours rounded) | 32 lines: INR 11.0 crore
+
+Pump timers: INR 0.98 lakh a year for INR 6 lakh, which allows for 24 controls a line at INR 25,000 (a guess, one a street)
+Bareilly: 55 tube wells for 9.38 lakh people = 39 lines of 24,000 people = 1.4 wells a line, 0.9 of them filling tanks
+  break-even at average use, 20 kW, against a grid battery with support: timers must cost under INR 3.2 lakh a line
+  break-even at average use, 20 kW, against a grid battery without support: timers must cost under INR 5.7 lakh a line
+  break-even at full rated power, 36 kW, against a grid battery with support: timers must cost under INR 5.8 lakh a line
+  break-even at full rated power, 36 kW, against a grid battery without support: timers must cost under INR 10.3 lakh a line
+Energy moved to midday if pumps run every evening today: 34 kW all pumps about 22 MWh, tank-filling only 14.4 MWh a year a line, 461 for 32 lines
+Timers used every day: INR 6.8 for each unit moved; with controller and meters INR 14.9
+Tower and cooler fee in the model, INR 12 a unit, 60 evenings: typical line INR 79,200 a year, full kit INR 115,200. Swap hub: wear and recharging paid, no margin. Water department: no fee costed
+Full kit INR 34.5 lakh = timers 6 + tower and cooler switches 4 + swap hub 8.2 + controller and meters 3 + battery 13.3

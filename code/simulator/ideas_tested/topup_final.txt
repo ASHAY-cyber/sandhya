@@ -1,0 +1,9 @@
+Later dates, a 0.95, b 0.7, draws 1600-1611
+full kit UP: promise 123.8 kW missed 2.33% | update 144.1 kW, any missed 3.32% (first hour 1.68, second 3.24; stressed 2.68) | delivered 153.8 kW
+full kit BD: promise 125.3 kW missed 2.28% | update 142.8 kW, any missed 2.39% (first hour 1.52, second 2.33; stressed 2.44) | delivered 161.3 kW
+typical line UP: promise 94.7 kW missed 2.71% | update 94.8 kW, any missed 3.31% (first hour 1.88, second 3.31; stressed 2.85) | delivered 94.3 kW
+typical line BD: promise 94.4 kW missed 2.44% | update 94.4 kW, any missed 2.44% (first hour 1.65, second 2.44; stressed 2.44) | delivered 95.0 kW
+full kit UP: dark hours 23.63 with the 17:45 promise only, 23.28 with updates | hours a season with a late extra cut 29.4, 36.7
+full kit BD: dark hours 20.99 with the 17:45 promise only, 20.39 with updates | hours a season with a late extra cut 0.2, 0.9
+typical line UP: dark hours 25.17 with the 17:45 promise only, 25.17 with updates | hours a season with a late extra cut 42.4, 42.4
+typical line BD: dark hours 22.05 with the 17:45 promise only, 22.05 with updates | hours a season with a late extra cut 3.6, 3.6

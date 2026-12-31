@@ -1,0 +1,32 @@
+all 668 feeder-days
+days per block, blocks, supported draws: 7 78 5000
+AI miss % [3.2166 2.0242 4.7919]
+AI - rule kW [3.5792 2.1509 4.9239]
+AI - rule overload pp [-0.159 -0.512  0.   ]
+AI - reader kW [-5.0208 -6.4663 -3.6895]
+days per block, blocks, supported draws: 14 40 5000
+AI miss % [3.2166 1.9596 4.938 ]
+AI - rule kW [3.5792 2.1061 4.9892]
+AI - rule overload pp [-0.159  -0.5144  0.    ]
+AI - reader kW [-5.0208 -6.5262 -3.5964]
+days per block, blocks, supported draws: 28 21 5000
+AI miss % [3.2166 2.1117 4.4473]
+AI - rule kW [3.5792 1.8803 5.1311]
+AI - rule overload pp [-0.159  -0.5793  0.    ]
+AI - reader kW [-5.0208 -6.8102 -3.4488]
+same dates 352 feeder-days
+days per block, blocks, supported draws: 7 37 5000
+AI miss % [3.0612 1.8344 4.6351]
+AI - rule kW [3.4659 1.4902 5.1884]
+AI - rule overload pp [-0.1657 -0.4961  0.    ]
+AI - reader kW [-4.9664 -6.9036 -3.2557]
+days per block, blocks, supported draws: 14 21 5000
+AI miss % [3.0612 1.7324 4.7261]
+AI - rule kW [3.4659 1.3015 5.574 ]
+AI - rule overload pp [-0.1657 -0.5244  0.    ]
+AI - reader kW [-4.9664 -7.1185 -2.8936]
+days per block, blocks, supported draws: 28 12 5000
+AI miss % [3.0612 1.9274 4.3273]
+AI - rule kW [3.4659 1.208  5.693 ]
+AI - rule overload pp [-0.1657 -0.5725  0.    ]
+AI - reader kW [-4.9664 -7.3071 -2.7094]

@@ -1,0 +1,14 @@
+Later dates, draws 1500-1511, typical line. Dates studied before: a check, not a blind test.
+UP folder 22    | refused, all 1.04% stressed 0.74% | by line, stressed 1.06 0.42 | kW all 45.65 stressed 25.40 | missed all 2.85% stressed 15.15% | over all 24.429% stressed 96.107% | kWh over, stressed 850.0
+UP line old     | refused, all 1.13% stressed 0.89% | by line, stressed 1.15 0.63 | kW all 47.20 stressed 32.56 | missed all 1.64% stressed 0.82% | over all 24.429% stressed 96.107% | kWh over, stressed 852.0 | other marks: pass
+UP line new     | refused, all 0.32% stressed 0.40% | by line, stressed 0.48 0.32 | kW all 45.55 stressed 31.31 | missed all 1.73% stressed 1.48% | over all 24.438% stressed 96.175% | kWh over, stressed 853.2 | other marks: overload rate no higher, all; overload rate no higher, stressed; all-evening kW >= reference
+UP shortage old | refused, all 1.13% stressed 0.89% | by line, stressed 1.15 0.63 | kW all 93.79 stressed 94.45 | missed all 2.69% stressed 2.07% | over all 26.092% stressed 96.175% | kWh over, stressed 874.6
+UP shortage new | refused, all 0.32% stressed 0.40% | by line, stressed 0.48 0.32 | kW all 93.76 stressed 94.43 | missed all 2.69% stressed 2.07% | over all 26.092% stressed 96.175% | kWh over, stressed 875.0
+BD folder 22    | refused, all 0.97% stressed 0.94% | by line, stressed 1.12 0.94 0.00 1.12 1.27 1.22 | kW all 49.52 stressed 33.10 | missed all 2.46% stressed 14.40% | over all 7.706% stressed 71.656% | kWh over, stressed 515.9
+BD line old     | refused, all 0.97% stressed 1.04% | by line, stressed 1.12 0.59 0.00 1.78 1.34 1.41 | kW all 50.65 stressed 38.28 | missed all 1.93% stressed 2.86% | over all 7.706% stressed 71.656% | kWh over, stressed 516.3 | other marks: pass
+BD line new     | refused, all 0.28% stressed 0.67% | by line, stressed 0.26 0.45 1.68 0.46 0.83 0.37 | kW all 48.88 stressed 36.90 | missed all 1.90% stressed 2.94% | over all 7.723% stressed 71.656% | kWh over, stressed 517.7 | other marks: overload rate no higher, all; all-evening kW >= reference
+BD shortage old | refused, all 0.97% stressed 1.04% | by line, stressed 1.12 0.59 0.00 1.78 1.34 1.41 | kW all 93.68 stressed 93.41 | missed all 2.51% stressed 2.14% | over all 10.293% stressed 91.413% | kWh over, stressed 554.4
+BD shortage new | refused, all 0.28% stressed 0.67% | by line, stressed 0.26 0.45 1.68 0.46 0.83 0.37 | kW all 93.65 stressed 93.39 | missed all 2.51% stressed 2.14% | over all 10.293% stressed 91.413% | kWh over, stressed 555.4
+MARK 1, refused at most 0.5% in every group: FAILED
+MARK 2, full kit UP, every number identical, line and shortage mode: True
+MARK 2, full kit BD, every number identical, line and shortage mode: True

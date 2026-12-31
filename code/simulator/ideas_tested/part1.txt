@@ -1,0 +1,22 @@
+
+full kit UP: 129.99 kW needed 18:00 to 19:00, 167 evenings x 12 draws
+  folder 22        ordinary: kW  115.3 promise  115.8 missed  4.12% over 22.182% | surge: kW   87.1 promise  112.3 missed 88.11% over  97.70% kWh  125.0 | misses pass 5% if surges come on more than 1.1% of evenings
+  line             ordinary: kW  116.1 promise  116.4 missed  2.08% over 22.182% | surge: kW   88.5 promise  113.3 missed 83.92% over  97.70% kWh  125.9 | misses pass 5% if surges come on more than 3.6% of evenings
+  smaller promise  ordinary: kW   73.3 promise   73.4 missed  0.07% over 22.458% | surge: kW   72.8 promise   73.1 missed  3.10% over  97.70% kWh  122.4 | misses pass 5% if surges come on more than (never)
+  bound: at most 121.4 kW (163.2 if the overload nobody can prevent after 19:00 is ignored, 84 kWh); required (folder 22 on ordinary evenings) 115.3 kW: not shown by this simpler bound
+
+full kit BD: 129.99 kW needed 18:00 to 19:00, 566 evenings x 12 draws
+  folder 22        ordinary: kW  120.3 promise  120.7 missed  2.71% over  5.922% | surge: kW   87.3 promise  119.5 missed 92.73% over  11.74% kWh   29.2 | misses pass 5% if surges come on more than 2.5% of evenings
+  line             ordinary: kW  120.7 promise  121.1 missed  2.23% over  5.916% | surge: kW   87.7 promise  119.9 missed 91.77% over  11.75% kWh   29.1 | misses pass 5% if surges come on more than 3.1% of evenings
+  smaller promise  ordinary: kW   72.2 promise   72.2 missed  0.12% over  5.518% | surge: kW   72.1 promise   72.3 missed  2.15% over  10.96% kWh   27.7 | misses pass 5% if surges come on more than (never)
+  bound: at most 108.2 kW (115.4 if the overload nobody can prevent after 19:00 is ignored, 14 kWh); required (folder 22 on ordinary evenings) 120.3 kW: confirmed, out of reach
+
+typical line UP: 105 kW needed 18:00 to 19:00, 167 evenings x 12 draws
+  folder 22        ordinary: kW   46.0 promise   46.1 missed  2.92% over 24.507% | surge: kW   38.7 promise   43.8 missed 70.31% over  97.39% kWh  135.0 | misses pass 5% if surges come on more than 3.1% of evenings
+  line             ordinary: kW   46.0 promise   46.0 missed  1.67% over 24.499% | surge: kW   40.0 promise   44.7 missed 64.74% over  97.39% kWh  136.1 | misses pass 5% if surges come on more than 5.3% of evenings
+  smaller promise  ordinary: kW   39.8 promise   39.8 missed  0.33% over 24.507% | surge: kW   38.5 promise   39.0 missed  5.69% over  97.39% kWh  135.7 | misses pass 5% if surges come on more than 87.2% of evenings
+
+typical line BD: 105 kW needed 18:00 to 19:00, 566 evenings x 12 draws
+  folder 22        ordinary: kW   49.3 promise   49.4 missed  2.50% over  7.678% | surge: kW   41.1 promise   48.4 missed 84.47% over  13.53% kWh   35.9 | misses pass 5% if surges come on more than 3.1% of evenings
+  line             ordinary: kW   48.8 promise   48.9 missed  1.94% over  7.713% | surge: kW   41.1 promise   48.0 missed 81.92% over  13.53% kWh   36.0 | misses pass 5% if surges come on more than 3.8% of evenings
+  smaller promise  ordinary: kW   41.1 promise   41.1 missed  0.58% over  7.679% | surge: kW   40.3 promise   40.7 missed  4.14% over  13.31% kWh   36.0 | misses pass 5% if surges come on more than (never)

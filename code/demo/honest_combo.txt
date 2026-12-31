@@ -1,0 +1,8 @@
+full kit      62 kW pumps, paused charging counted   29.3 to 22.1 dark hours (24% less)
+full kit      62 kW pumps, charging not counted      29.3 to 22.6 dark hours (23% less)
+full kit      34 kW pumps, paused charging counted   29.3 to 23.0 dark hours (21% less)
+full kit      34 kW pumps, charging not counted      29.3 to 23.5 dark hours (20% less)
+typical line  62 kW pumps, paused charging counted   29.3 to 24.2 dark hours (17% less)
+typical line  62 kW pumps, charging not counted      29.3 to 24.3 dark hours (17% less)
+typical line  34 kW pumps, paused charging counted   29.3 to 25.1 dark hours (14% less)
+typical line  34 kW pumps, charging not counted      29.3 to 25.2 dark hours (14% less)

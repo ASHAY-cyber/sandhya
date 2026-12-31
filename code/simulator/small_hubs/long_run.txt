@@ -1,0 +1,8 @@
+UP all            line old | 0.972% (0.93 to 1.02) | by line 0.99 0.96 | asked 658048 | a 12-draw run is over 0.5% in 16 of 16
+UP all            line new | 0.285% (0.26 to 0.31) | by line 0.30 0.28 | asked 656775 | a 12-draw run is over 0.5% in 0 of 16
+UP stressed 19-21 line old | 1.040% (0.94 to 1.14) | by line 1.06 1.02 | asked 75625 | a 12-draw run is over 0.5% in 16 of 16
+UP stressed 19-21 line new | 0.371% (0.32 to 0.43) | by line 0.47 0.28 | asked 75665 | a 12-draw run is over 0.5% in 4 of 16
+BD all            line old | 0.927% (0.91 to 0.95) | by line 0.96 0.95 0.96 0.89 0.90 0.90 | asked 2230229 | a 12-draw run is over 0.5% in 16 of 16
+BD all            line new | 0.277% (0.27 to 0.29) | by line 0.28 0.30 0.27 0.27 0.26 0.28 | asked 2226048 | a 12-draw run is over 0.5% in 0 of 16
+BD stressed 19-21 line old | 1.119% (1.03 to 1.22) | by line 1.20 1.08 0.88 1.25 1.15 1.15 | asked 140429 | a 12-draw run is over 0.5% in 16 of 16
+BD stressed 19-21 line new | 0.407% (0.36 to 0.46) | by line 0.35 0.44 0.41 0.48 0.32 0.44 | asked 140177 | a 12-draw run is over 0.5% in 3 of 16

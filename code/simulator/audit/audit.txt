@@ -1,0 +1,30 @@
+
+full kit, UP: 6680 separate groups on 79 weeks, margin 5.4%. Most any line delivered beyond what its stores held: -0.000000 kWh
+  (a) old rule, figures summed   no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  (b) old rule, new margin       no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  (c) new rule, no margin        no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  (d) new rule and margin        no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  misses counted in (d): 0 of 6680 groups. Fewer than (a) by inf times; cautious lower end 0 times. One line alone with its towers and coolers stopped at 20:00 misses 99.4%
+
+full kit, BD: 22710 separate groups on 95 weeks, margin 5.5%. Most any line delivered beyond what its stores held: -0.000000 kWh
+  (a) old rule, figures summed   no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  (b) old rule, new margin       no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  (c) new rule, no margin        no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  (d) new rule and margin        no extra stop   0.00% (0.00 to 0.00) | one machine stops   0.00% (0.00 to 0.00)  worst case: {'trip': 1, 'at': 3}
+  misses counted in (d): 0 of 22710 groups. Fewer than (a) by inf times; cautious lower end 0 times. One line alone with its towers and coolers stopped at 20:00 misses 99.8%
+
+typical line, UP: 6680 separate groups on 79 weeks, margin 7.3%. Most any line delivered beyond what its stores held: 0.000000 kWh
+  (a) old rule, figures summed   no extra stop  55.55% (54.39 to 56.77) | one machine stops 100.00% (100.00 to 100.00)  worst case: {'trip': 1, 'at': 3}
+  (b) old rule, new margin       no extra stop   0.29% (0.16 to 0.45) | one machine stops   2.91% (2.50 to 3.31)  worst case: {'trip': 4, 'at': 3}
+  (c) new rule, no margin        no extra stop  42.48% (41.06 to 43.91) | one machine stops  90.79% (90.01 to 91.52)  worst case: {'trip': 4, 'at': 11}
+  (d) new rule and margin        no extra stop   0.03% (0.00 to 0.08) | one machine stops   0.12% (0.05 to 0.21)  worst case: {'trip': 1, 'at': 3}
+  misses counted in (d): 8 of 6680 groups. Fewer than (a) by 820 times; cautious lower end 474 times. One line alone with its towers and coolers stopped at 20:00 misses 100.0%
+
+typical line, BD: 22710 separate groups on 95 weeks, margin 7.3%. Most any line delivered beyond what its stores held: 0.000000 kWh
+  (a) old rule, figures summed   no extra stop  46.57% (45.87 to 47.26) | one machine stops  99.28% (99.17 to 99.39)  worst case: {'trip': 4, 'at': 3}
+  (b) old rule, new margin       no extra stop   0.25% (0.18 to 0.32) | one machine stops   2.06% (1.86 to 2.27)  worst case: {'trip': 4, 'at': 3}
+  (c) new rule, no margin        no extra stop  41.77% (41.07 to 42.48) | one machine stops  90.31% (89.76 to 90.85)  worst case: {'trip': 4, 'at': 11}
+  (d) new rule and margin        no extra stop   0.04% (0.02 to 0.06) | one machine stops   0.22% (0.15 to 0.29)  worst case: {'trip': 4, 'at': 3}
+  misses counted in (d): 47 of 22710 groups. Fewer than (a) by 450 times; cautious lower end 337 times. One line alone with its towers and coolers stopped at 20:00 misses 100.0%
+
+CLAIM "100 times fewer": lowest cautious value 0: NOT ALLOWED

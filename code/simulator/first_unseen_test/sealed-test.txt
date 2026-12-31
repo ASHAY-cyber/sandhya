@@ -1,0 +1,72 @@
+
+MAIN TEST, Bareilly and Mathura, May 2020 on: 668 evenings; over the limit with no equipment on 26.6%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     247.2    232.7    176.8     75.6     18.41      98.8     0.02  19.9
+counts, 90%          229.2    225.2    214.8     13.6     17.75      97.9     0.02  19.9
+reader, no limit     251.0    238.5    186.4     72.0     18.24      97.9     0.08  23.3
+reader, 90%          232.7    229.1    219.9     11.1     17.41      96.9     0.08  23.3
+reader, 79%          206.3    204.5    199.6      6.0     15.75      94.2     0.08  23.3
+
+0. Strain: over the limit with no equipment on 26.6% of evenings   PASS
+1. Promise missed on 11.1% of evenings (7.7 to 14.7)   FAIL
+2. Misses, 90% limit minus no limit: -60.98 (-67.41 to -53.79) points   PASS
+3. Reader minus counts: kept +3.90 (+3.70 to +4.11) kW, missed -2.51 (-3.07 to -1.98) points, refused 0.08%   PASS
+4. Overloaded evenings, reader minus counts: -0.34 (-0.64 to -0.10) points   PASS
+
+--- Side checks, no marks ---
+
+April to June: 161 evenings; over the limit with no equipment on 51.1%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     232.8    226.9    203.1     40.4     35.27     161.9     0.02  19.6
+counts, 90%          224.3    222.5    218.4      7.7     35.21     160.0     0.02  19.6
+reader, no limit     236.7    231.8    211.9     34.6     35.15     159.9     0.12  23.1
+reader, 90%          228.0    226.5    223.0      5.7     35.03     157.5     0.12  23.1
+reader, 79%          205.4    204.8    203.2      3.1     29.67     148.3     0.12  23.1
+
+Bareilly: 492 evenings; over the limit with no equipment on 29.3%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     243.2    230.7    181.6     68.3     19.97     140.6     0.03  20.2
+counts, 90%          226.9    223.6    215.6     11.5     19.44     139.6     0.03  20.2
+reader, no limit     247.0    236.0    190.0     65.3     19.85     139.5     0.10  23.4
+reader, 90%          230.4    227.4    220.3      9.5     19.11     138.3     0.10  23.4
+reader, 79%          205.1    203.7    199.5      5.7     17.68     135.1     0.10  23.4
+
+Mathura: 176 evenings; over the limit with no equipment on 23.9%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     251.2    234.7    172.0     82.9     16.86      56.9     0.01  19.7
+counts, 90%          231.5    226.8    214.0     15.7     16.05      56.2     0.01  19.7
+reader, no limit     255.0    241.0    182.8     78.8     16.62      56.3     0.06  23.1
+reader, 90%          235.0    230.8    219.5     12.7     15.72      55.4     0.06  23.1
+reader, 79%          207.5    205.3    199.8      6.3     13.83      53.3     0.06  23.1
+
+Both cities' homes as one line: 254 evenings; over the limit with no equipment on 26.0%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     239.8    226.8    174.1     73.2     15.85     113.7     0.03  18.2
+counts, 90%          222.5    219.9    213.3     10.7     15.85     113.2     0.03  18.2
+reader, no limit     243.2    232.4    183.5     70.4     15.75     112.5     0.09  21.7
+reader, 90%          225.7    223.3    217.7      8.0     15.75     111.9     0.09  21.7
+reader, 79%          201.6    200.6    197.8      4.1     14.37     109.6     0.09  21.7
+
+Both cities' homes as one line, April to June: 49 evenings; over the limit with no equipment on 55.1%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     223.4    217.7    194.1     41.5     41.33     232.9     0.04  18.3
+counts, 90%          214.8    213.5    211.4      5.6     41.33     231.7     0.04  18.3
+reader, no limit     225.9    221.4    202.3     35.7     40.65     229.5     0.17  21.7
+reader, 90%          217.2    216.0    214.3      3.7     40.65     227.9     0.17  21.7
+reader, 79%          199.1    198.7    197.8      2.2     35.54     221.7     0.17  21.7
+
+One fixed scale, heavy summers: 668 evenings; over the limit with no equipment on 39.0%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     214.2    201.4    152.6     66.3     35.23    1009.4     0.04  19.4
+counts, 90%          198.4    194.9    187.3     10.7     34.38    1008.3     0.04  19.4
+reader, no limit     216.8    205.9    160.4     64.6     34.91    1005.9     0.18  22.6
+reader, 90%          200.8    197.7    191.0      8.6     33.75    1004.6     0.18  22.6
+reader, 79%          178.4    176.7    172.5      5.5     33.06    1000.0     0.18  22.6
+
+One fixed scale, heavy summers, April to June: 161 evenings; over the limit with no equipment on 45.9%
+                   promise  kept kW  weakest  missed% overload% above kWh refused%  sets
+counts, no limit     205.1    193.9    153.5     56.5     41.67    1102.1     0.05  18.9
+counts, 90%          192.2    188.6    180.1     11.3     41.32    1100.9     0.05  18.9
+reader, no limit     208.2    198.8    161.3     54.7     39.46    1098.1     0.18  22.4
+reader, 90%          195.1    191.9    184.6      9.4     39.14    1096.6     0.18  22.4
+reader, 79%          173.8    172.3    168.3      6.2     38.55    1091.2     0.18  22.4

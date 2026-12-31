@@ -1,0 +1,26 @@
+
+full kit, UP, shortage mode, 32 lines, missed %: normal evenings, and with one more machine stopping at 20:45
+  exact gauges           as shown   0.00   0.00 (a line alone   2.2, figure 117.7 kW, delivered 161.9) | corrected   0.00   0.00 (a line alone   2.2, figure 117.7 kW, delivered 161.9)
+  each up to 10% wrong   as shown   0.00   0.00 (a line alone   2.8, figure 117.7 kW, delivered 159.4) | corrected   0.00   0.00 (a line alone   2.2, figure 115.1 kW, delivered 159.4)
+  all 5% high            as shown   0.00   0.00 (a line alone   2.8, figure 117.7 kW, delivered 156.0) | corrected   0.00   0.00 (a line alone   2.2, figure 111.6 kW, delivered 155.9)
+  all 10% high           as shown   0.20   0.35 (a line alone  38.0, figure 117.7 kW, delivered 150.2) | corrected   0.00   0.00 (a line alone   2.1, figure 105.8 kW, delivered 150.1)
+
+full kit, BD, shortage mode, 32 lines, missed %: normal evenings, and with one more machine stopping at 20:45
+  exact gauges           as shown   0.00   0.00 (a line alone   2.2, figure 118.4 kW, delivered 161.7) | corrected   0.00   0.00 (a line alone   2.2, figure 118.4 kW, delivered 161.7)
+  each up to 10% wrong   as shown   0.00   0.00 (a line alone   3.0, figure 118.4 kW, delivered 160.0) | corrected   0.00   0.00 (a line alone   2.2, figure 116.8 kW, delivered 160.1)
+  all 5% high            as shown   0.00   0.00 (a line alone   2.9, figure 118.4 kW, delivered 155.9) | corrected   0.00   0.00 (a line alone   2.2, figure 112.4 kW, delivered 155.7)
+  all 10% high           as shown   1.12   4.99 (a line alone  62.8, figure 118.4 kW, delivered 150.1) | corrected   0.00   0.00 (a line alone   2.1, figure 106.6 kW, delivered 149.9)
+
+typical line, UP, shortage mode, 32 lines, missed %: normal evenings, and with one more machine stopping at 20:45
+  exact gauges           as shown   0.02   0.11 (a line alone   2.5, figure  87.7 kW, delivered  95.2) | corrected   0.02   0.11 (a line alone   2.5, figure  87.7 kW, delivered  95.2)
+  each up to 10% wrong   as shown  48.99  87.63 (a line alone  69.5, figure  87.7 kW, delivered  93.2) | corrected   0.06   0.48 (a line alone  36.6, figure  85.7 kW, delivered  93.3)
+  all 5% high            as shown 100.00 100.00 (a line alone 100.0, figure  87.7 kW, delivered  90.5) | corrected   0.04   0.49 (a line alone  41.5, figure  82.8 kW, delivered  90.3)
+  all 10% high           as shown 100.00 100.00 (a line alone 100.0, figure  87.7 kW, delivered  85.8) | corrected   0.02   0.10 (a line alone  41.5, figure  78.1 kW, delivered  85.7)
+
+typical line, BD, shortage mode, 32 lines, missed %: normal evenings, and with one more machine stopping at 20:45
+  exact gauges           as shown   0.00   0.14 (a line alone   2.4, figure  87.6 kW, delivered  95.0) | corrected   0.00   0.14 (a line alone   2.4, figure  87.6 kW, delivered  95.0)
+  each up to 10% wrong   as shown  17.94  43.88 (a line alone  58.8, figure  87.6 kW, delivered  93.6) | corrected   0.03   0.26 (a line alone  32.0, figure  86.5 kW, delivered  93.8)
+  all 5% high            as shown 100.00 100.00 (a line alone 100.0, figure  87.6 kW, delivered  90.3) | corrected   0.04   0.28 (a line alone  36.2, figure  82.8 kW, delivered  90.2)
+  all 10% high           as shown 100.00 100.00 (a line alone 100.0, figure  87.6 kW, delivered  85.6) | corrected   0.00   0.14 (a line alone  35.1, figure  78.1 kW, delivered  85.5)
+
+Worst with correction, normal evenings: 0.06% (mark under 1)

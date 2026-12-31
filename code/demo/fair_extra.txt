@@ -1,0 +1,4 @@
+typical line, line mode used in a shortage     help  67 kW | 29.3 to 27.1 dark hours (7% less)
+full kit, line mode used in a shortage         help 140 kW | 29.3 to 24.6 dark hours (16% less)
+full kit, pack model replaced by a count       help 171 kW | 29.3 to 24.0 dark hours (18% less)
+typical line, pack model replaced by a count   help 113 kW | 29.3 to 25.6 dark hours (12% less)

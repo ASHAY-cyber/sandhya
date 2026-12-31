@@ -1,0 +1,171 @@
+
+FULL KIT, surge 18:00 to 19:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.01    0.00    0.00  passes  129.99/None s0t1
+folder 26            97.50   40.19   40.89  FAILS  129.99/None s1t1
+band 0 gain 1         0.00    0.00    0.00  passes  129.99/None s0t1
+band 0 gain 2         0.00    0.00    0.00  passes  129.99/None s0t1
+band 0 gain 4         0.00    0.00    0.00  passes  129.99/None s0t1
+band 2 gain 1         0.00    0.00    0.00  passes  129.99/None s0t1
+band 2 gain 2         0.00    0.00    0.00  passes  129.99/None s0t1
+band 2 gain 4         0.00    0.00    0.00  passes  129.99/None s0t1
+band 5 gain 1         0.00    0.00    0.00  passes  129.99/None s0t1
+band 5 gain 2         0.00    0.00    0.00  passes  129.99/None s0t1
+band 5 gain 4         0.00    0.00    0.00  passes  129.99/None s0t1
+band 10 gain 1        0.00    0.00    0.00  passes  129.99/None s0t1
+band 10 gain 2        0.00    0.00    0.00  passes  129.99/None s0t1
+band 10 gain 4        0.00    0.00    0.00  passes  129.99/None s0t1
+band 26 gain 1        0.00    0.00    0.00  passes  129.99/None s0t1
+band 26 gain 2        0.00    0.00    0.00  passes  129.99/None s0t1
+band 26 gain 4        0.00    0.00    0.00  passes  129.99/None s0t1
+
+FULL KIT, surge 19:00 to 20:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.01    0.00    0.00  passes  170/None s2t0
+folder 26             0.01    0.00    3.19  passes  170/None s2t0
+band 0 gain 1         0.06    0.00    3.19  passes  170/None s0t1
+band 0 gain 2         0.08    0.00    3.19  passes  170/None s0t1
+band 0 gain 4         0.19    0.00    3.19  passes  170/None s0t1
+band 2 gain 1         0.06    0.00    3.19  passes  170/None s0t1
+band 2 gain 2         0.25    0.00    3.19  passes  170/None s0t1
+band 2 gain 4         0.25    0.00    3.19  passes  170/None s0t1
+band 5 gain 1         0.05    0.00    3.19  passes  170/None s0t1
+band 5 gain 2         0.14    0.00    3.19  passes  170/None s0t1
+band 5 gain 4         0.21    0.01    3.19  passes  170/None s0t1
+band 10 gain 1        0.04    0.00    3.19  passes  190/None s0t1
+band 10 gain 2        0.09    0.00    3.19  passes  190/None s0t1
+band 10 gain 4        0.21    0.00    3.19  passes  170/None s0t1
+band 26 gain 1        0.02    0.00    3.18  passes  190/None s0t1
+band 26 gain 2        0.04    0.00    3.19  passes  190/None s0t1
+band 26 gain 4        0.06    0.00    3.19  passes  190/None s0t1
+
+FULL KIT, surge 18:00 to 20:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.03    0.01    0.00  passes  125/None s0t1
+folder 26            97.50   37.91   70.33  FAILS  129.99/None s1t1
+band 0 gain 1        11.09    0.35   33.86  FAILS  125/None s1t1
+band 0 gain 2        11.92    0.54   34.46  FAILS  125/None s1t1
+band 0 gain 4        13.05    0.62   34.50  FAILS  120/None s1t1
+band 2 gain 1        10.89    0.33   33.76  FAILS  125/None s1t1
+band 2 gain 2        11.92    0.52   34.45  FAILS  125/None s1t1
+band 2 gain 4        12.83    0.61   34.50  FAILS  120/None s1t1
+band 5 gain 1        10.59    0.30   33.58  FAILS  125/None s1t1
+band 5 gain 2        11.92    0.49   34.43  FAILS  125/None s1t1
+band 5 gain 4        11.92    0.59   34.50  FAILS  125/None s1t1
+band 10 gain 1       10.09    0.25   33.20  FAILS  125/None s1t1
+band 10 gain 2       11.92    0.44   34.39  FAILS  125/None s1t1
+band 10 gain 4       11.92    0.55   34.50  FAILS  125/None s1t1
+band 26 gain 1        7.34    0.19   31.11  FAILS  120/None s1t1
+band 26 gain 2       10.25    0.29   33.95  FAILS  125/None s1t1
+band 26 gain 4       11.30    0.36   34.43  FAILS  125/None s1t1
+
+FULL KIT, surge 20:00 to 21:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.01    0.00    0.00  passes  150/None s0t1
+folder 26             0.01    0.00    0.07  passes  150/None s0t1
+band 0 gain 1         0.01    0.00    0.07  passes  150/None s0t1
+band 0 gain 2         0.03    0.00    0.07  passes  170/None s0t1
+band 0 gain 4         0.01    0.00    0.07  passes  150/None s0t1
+band 2 gain 1         0.01    0.00    0.07  passes  150/None s0t1
+band 2 gain 2         0.02    0.00    0.07  passes  170/None s0t1
+band 2 gain 4         0.01    0.00    0.07  passes  150/None s0t1
+band 5 gain 1         0.01    0.00    0.07  passes  150/None s0t1
+band 5 gain 2         0.01    0.00    0.07  passes  150/None s0t1
+band 5 gain 4         0.07    0.00    0.07  passes  170/None s0t1
+band 10 gain 1        0.01    0.00    0.07  passes  150/None s0t1
+band 10 gain 2        0.01    0.00    0.07  passes  150/None s0t1
+band 10 gain 4        0.01    0.00    0.07  passes  150/None s0t1
+band 26 gain 1        0.01    0.00    0.07  passes  150/None s0t1
+band 26 gain 2        0.01    0.00    0.07  passes  150/None s0t1
+band 26 gain 4        0.02    0.00    0.07  passes  190/None s0t1
+
+TYPICAL LINE, surge 18:00 to 19:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.01    0.01    0.00  passes  105/None s2t0
+folder 26            24.52    8.44    8.78  FAILS  105/None s1t1
+band 0 gain 1         0.00    0.00    0.00  passes  60/None s1t1
+band 0 gain 2         0.00    0.00    0.00  passes  60/None s1t1
+band 0 gain 4         0.00    0.00    0.00  passes  60/None s1t1
+band 2 gain 1         0.00    0.00    0.00  passes  60/None s1t1
+band 2 gain 2         0.00    0.00    0.00  passes  60/None s1t1
+band 2 gain 4         0.00    0.00    0.00  passes  60/None s1t1
+band 5 gain 1         0.00    0.00    0.00  passes  60/None s1t1
+band 5 gain 2         0.00    0.00    0.00  passes  60/None s1t1
+band 5 gain 4         0.00    0.00    0.00  passes  60/None s1t1
+band 10 gain 1        0.00    0.00    0.00  passes  60/None s1t1
+band 10 gain 2        0.00    0.00    0.00  passes  60/None s1t1
+band 10 gain 4        0.00    0.00    0.00  passes  60/None s1t1
+band 26 gain 1        0.00    0.00    0.00  passes  60/None s1t1
+band 26 gain 2        0.00    0.00    0.00  passes  60/None s1t1
+band 26 gain 4        0.00    0.00    0.00  passes  60/None s1t1
+
+TYPICAL LINE, surge 19:00 to 20:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.01    0.00    0.00  passes  105/None s2t1
+folder 26             0.77    0.01    0.04  passes  95/None s2t0
+band 0 gain 1         0.03    0.00    0.04  passes  105/None s0t1
+band 0 gain 2         0.14    0.00    0.04  passes  105/None s0t1
+band 0 gain 4         0.92    0.01    0.04  passes  105/None s0t1
+band 2 gain 1         0.03    0.00    0.04  passes  109.99/None s0t1
+band 2 gain 2         0.00    0.00    0.04  passes  110.01/None s0t1
+band 2 gain 4         0.00    0.00    0.04  passes  109.99/None s0t1
+band 5 gain 1         0.03    0.00    0.04  passes  109.99/None s0t1
+band 5 gain 2         0.02    0.00    0.04  passes  109.99/None s0t1
+band 5 gain 4         0.02    0.00    0.04  passes  109.99/None s0t1
+band 10 gain 1        0.02    0.00    0.03  passes  115/None s0t1
+band 10 gain 2        0.03    0.00    0.04  passes  109.99/None s0t1
+band 10 gain 4        0.02    0.00    0.04  passes  115/None s0t1
+band 26 gain 1        0.01    0.00    0.03  passes  120/None s0t1
+band 26 gain 2        0.01    0.00    0.03  passes  115/None s0t1
+band 26 gain 4        0.02    0.00    0.03  passes  113/None s0t1
+
+TYPICAL LINE, surge 18:00 to 20:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.03    0.01    0.00  passes  85/None s0t1
+folder 26            60.86   19.32   37.42  FAILS  105/None s1t1
+band 0 gain 1        10.18    4.75   22.07  FAILS  105/None s1t1
+band 0 gain 2        13.60    7.49   28.64  FAILS  105/None s1t1
+band 0 gain 4        15.74    9.59   30.16  FAILS  105/None s1t1
+band 2 gain 1         9.97    4.45   21.20  FAILS  105/None s1t1
+band 2 gain 2        13.31    7.03   28.08  FAILS  105/None s1t1
+band 2 gain 4        15.41    8.85   30.12  FAILS  105/None s1t1
+band 5 gain 1         9.72    4.00   19.76  FAILS  105/None s1t1
+band 5 gain 2        12.71    6.41   26.93  FAILS  105/None s1t1
+band 5 gain 4        14.81    8.26   29.85  FAILS  105/None s1t1
+band 10 gain 1        9.22    3.32   17.11  FAILS  105/None s1t1
+band 10 gain 2       11.79    5.58   24.17  FAILS  105/None s1t1
+band 10 gain 4       13.88    7.00   28.43  FAILS  105/None s1t1
+band 26 gain 1        7.47    1.95    9.30  FAILS  105/None s1t1
+band 26 gain 2        9.37    3.13   12.69  FAILS  105/None s2t1
+band 26 gain 4       10.62    4.09   15.36  FAILS  105/None s1t1
+
+TYPICAL LINE, surge 20:00 to 21:00 | 20 W worst run (mark 1), worst average | 5 kW worst average above reference (mark 5)
+folder 22             0.01    0.00    0.00  passes  105/None s2t1
+folder 26             0.01    0.00    0.01  passes  105/None s2t1
+band 0 gain 1         0.00    0.00    0.01  passes  105/None s2t1
+band 0 gain 2         0.00    0.00    0.01  passes  105/None s2t1
+band 0 gain 4         0.00    0.00    0.01  passes  105/None s2t1
+band 2 gain 1         0.00    0.00    0.01  passes  105/None s2t1
+band 2 gain 2         0.00    0.00    0.01  passes  105/None s2t1
+band 2 gain 4         0.00    0.00    0.01  passes  105/None s2t1
+band 5 gain 1         0.00    0.00    0.01  passes  105/None s2t1
+band 5 gain 2         0.00    0.00    0.01  passes  105/None s2t1
+band 5 gain 4         0.00    0.00    0.01  passes  105/None s2t1
+band 10 gain 1        0.00    0.00    0.01  passes  105/None s2t1
+band 10 gain 2        0.00    0.00    0.01  passes  105/None s2t1
+band 10 gain 4        0.00    0.00    0.01  passes  105/None s2t1
+band 26 gain 1        0.00    0.00    0.01  passes  105/None s2t1
+band 26 gain 2        0.00    0.00    0.01  passes  105/None s2t1
+band 26 gain 4        0.00    0.00    0.01  passes  105/None s2t1
+
+CHOICE, average of both places and both draw sets, stressed: missed %, kWh over
+folder 22           14.782   770.088
+folder 26            2.251   771.171
+band 0 gain 1        3.887   770.891
+band 0 gain 2        3.352   770.909
+band 0 gain 4        3.181   770.921
+band 2 gain 1        3.902   770.889
+band 2 gain 2        3.428   770.906
+band 2 gain 4        3.176   770.919
+band 5 gain 1        3.940   770.885
+band 5 gain 2        3.529   770.900
+band 5 gain 4        3.251   770.915
+band 10 gain 1       4.068   770.879
+band 10 gain 2       3.740   770.893
+band 10 gain 4       3.435   770.906
+band 26 gain 1       4.308   770.860
+band 26 gain 2       3.975   770.872
+band 26 gain 4       3.880   770.877

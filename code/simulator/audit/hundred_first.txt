@@ -1,0 +1,31 @@
+Uttar Pradesh, 32 lines, 50 two-hour shortages. Nothing: 29.25 dark hours (check seasons 29.41; season.py gives 29.25)
+
+nothing else, cutting whole lines: 25 blocks (25 MW, 50 MWh). Choice  0.071, check  0.084 dark hours: 352 times fewer. INR 37 a home a month with support, 65 without
+   need 10 to 40%, average 25%     29.44 to   3.60: 8 times fewer
+   need 35% every time             40.43 to  10.07: 4 times fewer
+   three-hour shortages            42.28 to  13.04: 3 times fewer
+
+nothing else, cutting streets: 24 blocks (24 MW, 48 MWh). Choice  0.150, check  0.159 dark hours: 186 times fewer. INR 39 a home a month with support, 66 without
+   need 10 to 40%, average 25%     29.44 to   3.59: 8 times fewer
+   need 35% every time             40.43 to   9.78: 4 times fewer
+   three-hour shortages            42.28 to  11.99: 4 times fewer
+
+pump timers, cutting whole lines: 24 blocks (24 MW, 48 MWh). Choice  0.065, check  0.069 dark hours: 429 times fewer. INR 37 a home a month with support, 64 without
+   need 10 to 40%, average 25%     29.44 to   3.74: 8 times fewer
+   need 35% every time             40.43 to  10.16: 4 times fewer
+   three-hour shortages            42.28 to  13.07: 3 times fewer
+
+pump timers, cutting streets: 23 blocks (23 MW, 46 MWh). Choice  0.136, check  0.146 dark hours: 201 times fewer. INR 40 a home a month with support, 65 without
+   need 10 to 40%, average 25%     29.44 to   3.50: 8 times fewer
+   need 35% every time             40.43 to   9.78: 4 times fewer
+   three-hour shortages            42.28 to  11.93: 4 times fewer
+
+typical line kit, cutting whole lines: 20 blocks (20 MW, 40 MWh). Choice  0.288, check  0.298 dark hours: 99 times fewer. INR 44 a home a month with support, 66 without
+   need 10 to 40%, average 25%     29.44 to   4.48: 7 times fewer
+   need 35% every time             40.43 to  11.69: 3 times fewer
+   three-hour shortages            42.28 to  14.20: 3 times fewer
+
+typical line kit, cutting streets: 20 blocks (20 MW, 40 MWh). Choice  0.109, check  0.113 dark hours: 260 times fewer. INR 48 a home a month with support, 70 without
+   need 10 to 40%, average 25%     29.44 to   3.55: 8 times fewer
+   need 35% every time             40.43 to   9.66: 4 times fewer
+   three-hour shortages            42.28 to  11.66: 4 times fewer

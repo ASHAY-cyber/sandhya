@@ -1,0 +1,160 @@
+
+full kit, UP, line mode: promise 116.4 kW now, 78.5 with one store held spare | delivered 116.1, 78.5
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   2.08       0.14     116.1 |    22.18    116.5 |     0.12     0.00   survives
+battery trips 18:45                      65.89      25.51     108.0 |    23.35    124.1 |     2.35     4.56   BROKEN
+battery trips 19:00                      65.87      25.51     108.0 |    23.35    123.7 |     2.34     4.56   BROKEN
+battery trips 20:00                      56.24      26.67     112.6 |    22.82    121.0 |     2.59    10.94   BROKEN
+battery trips 20:45                      55.06      15.54     115.3 |    22.62    119.6 |     1.63     1.55   BROKEN
+towers+coolers trip 18:45                90.51      68.93      83.6 |    24.00    127.7 |    10.71    28.95   BROKEN
+towers+coolers trip 20:00                88.30      67.73     101.7 |    23.34    123.3 |     5.52    25.18   BROKEN
+towers+coolers trip 20:45                87.78      66.65     112.6 |    23.16    121.4 |     5.36    25.26   BROKEN
+half the packs taken 19:00                2.84       3.78     115.6 |    22.36    120.6 |     1.43     0.74   survives
+stores 10% emptier than shown             2.41       2.13     116.0 |    22.19    118.5 |     0.30     0.88   survives
+stores 5% emptier than shown              2.17       0.47     116.0 |    22.18    117.4 |     0.19     0.00   survives
+battery 20:45 + stores 5% emptier        55.73      21.73     115.3 |    22.65    120.4 |     2.09     6.22   BROKEN
+half packs + stores 10% emptier          23.87      23.91     114.8 |    23.22    123.3 |     2.73    12.36   weak
+half packs + battery 20:45               82.21      53.51     112.9 |    23.11    122.9 |     5.53    16.91   BROKEN
+battery + towers 18:45                   98.56      96.98      43.5 |    24.16    131.5 |    95.01    94.39   BROKEN
+meter 3 min late                          2.02       0.14     116.1 |    22.87    117.5 |     0.10     0.00   survives
+meter 15 min late                         2.11       0.61     116.1 |    24.60    121.0 |     0.15     0.41   survives
+meter frozen from 19:00                   2.10       0.27     116.2 |    25.13    126.7 |     0.15     0.07   survives
+meter drifts to +5 kW                     2.08       0.14     116.0 |    22.18    116.5 |     0.11     0.00   survives
+meter drifts to -5 kW                     2.08       0.14     116.1 |    22.27    116.5 |     0.11     0.00   survives
+meter drifts to +20 kW                    2.08       0.14     116.1 |    22.19    116.4 |     0.12     0.00   survives
+meter drifts to -20 kW                    2.07       0.14     116.0 |    22.39    116.5 |     0.12     0.00   survives
+meter 15 min late + half packs            2.62       1.82     115.6 |    24.01    123.7 |     1.46     1.02   survives
+
+full kit, UP, shortage mode: promise 123.8 kW now, 79.6 with one store held spare | delivered 123.3, 79.6
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   2.33       1.07     123.3 |    23.94    126.9 |     0.10     0.00   survives
+battery trips 18:45                      78.59      67.58     115.1 |    24.14    129.4 |     2.02     2.62   BROKEN
+battery trips 19:00                      78.59      67.58     115.1 |    24.14    129.4 |     2.02     2.62   BROKEN
+battery trips 20:00                      75.71      63.50     119.6 |    24.02    128.0 |     1.58     1.01   BROKEN
+battery trips 20:45                      67.71      57.18     122.5 |    23.95    127.1 |     1.54     0.81   BROKEN
+towers+coolers trip 18:45                96.71      95.48      86.2 |    24.43    131.4 |     8.98    23.76   BROKEN
+towers+coolers trip 20:00                96.89      95.89     106.0 |    24.07    128.9 |     6.04    17.06   BROKEN
+towers+coolers trip 20:45                95.88      93.76     119.3 |    23.98    127.4 |     4.59    14.88   BROKEN
+half the packs taken 19:00                2.69       2.39     122.8 |    24.02    127.9 |     1.46     0.60   survives
+stores 10% emptier than shown             2.89       3.55     123.2 |    23.98    127.3 |     0.58     0.27   survives
+stores 5% emptier than shown              2.46       1.73     123.3 |    23.96    127.1 |     0.25     0.07   survives
+battery 20:45 + stores 5% emptier        68.50      58.71     122.4 |    23.97    127.3 |     1.55     0.81   BROKEN
+half packs + stores 10% emptier          69.33      41.16     121.3 |    24.06    128.3 |     1.56     0.93   BROKEN
+half packs + battery 20:45               94.86      91.23     119.7 |    24.04    128.2 |     4.06     3.07   BROKEN
+battery + towers 18:45                   99.38      99.01      43.8 |    24.54    134.6 |    95.58    95.61   BROKEN
+
+full kit, BD, line mode: promise 121.1 kW now, 78.8 with one store held spare | delivered 120.7, 78.8
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   2.23       3.70     120.7 |     5.92     25.1 |     0.23     2.32   survives
+battery trips 18:45                      76.99      41.19     112.2 |     7.46     27.4 |     1.80     4.46   BROKEN
+battery trips 19:00                      76.98      41.09     112.2 |     7.38     27.1 |     1.80     4.46   BROKEN
+battery trips 20:00                      65.86      42.11     117.2 |     6.78     26.6 |     1.96     8.85   BROKEN
+battery trips 20:45                      65.81      42.48     119.9 |     6.43     26.1 |     2.04    11.17   BROKEN
+towers+coolers trip 18:45                93.49      79.03      85.1 |     7.88     28.5 |     8.12    30.76   BROKEN
+towers+coolers trip 20:00                91.17      75.58     105.3 |     7.18     27.3 |     3.61    19.22   BROKEN
+towers+coolers trip 20:45                90.65      73.71     116.9 |     6.91     26.7 |     3.38    17.85   BROKEN
+half the packs taken 19:00                2.90      11.20     120.2 |     6.74     26.9 |     1.73     5.32   survives
+stores 10% emptier than shown             2.83      14.92     120.6 |     6.13     25.9 |     0.67     7.42   survives
+stores 5% emptier than shown              2.37       6.81     120.7 |     6.00     25.5 |     0.32     3.24   survives
+battery 20:45 + stores 5% emptier        65.95      43.87     119.9 |     6.59     26.5 |     2.17    13.02   BROKEN
+half packs + stores 10% emptier          25.55      37.84     119.5 |     7.46     28.0 |     2.74    19.99   weak
+half packs + battery 20:45               87.37      71.30     117.2 |     7.24     27.6 |     4.91    20.07   BROKEN
+battery + towers 18:45                   99.10      96.74      44.4 |     8.58     31.0 |    95.10    94.74   BROKEN
+
+full kit, BD, shortage mode: promise 125.3 kW now, 79.6 with one store held spare | delivered 124.9, 79.6
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   2.28       2.24     124.9 |     9.35     30.1 |     0.12     0.47   survives
+battery trips 18:45                      83.70      76.18     116.2 |     9.36     31.2 |     1.76     2.94   BROKEN
+battery trips 19:00                      83.70      76.18     116.2 |     9.36     31.2 |     1.76     2.94   BROKEN
+battery trips 20:00                      83.35      74.68     120.7 |     9.35     30.7 |     1.56     2.36   BROKEN
+battery trips 20:45                      80.04      72.62     123.9 |     9.35     30.2 |     1.47     2.00   BROKEN
+towers+coolers trip 18:45                97.03      94.52      87.1 |     9.39     32.1 |     8.07    24.20   BROKEN
+towers+coolers trip 20:00                97.23      94.78     105.9 |     9.35     31.1 |     9.32    25.73   BROKEN
+towers+coolers trip 20:45                97.38      95.27     120.1 |     9.35     30.4 |    12.65    28.64   BROKEN
+half the packs taken 19:00                2.44       2.44     124.4 |     9.35     30.5 |     1.47     1.77   survives
+stores 10% emptier than shown            70.83      61.49     124.3 |     9.35     30.4 |     1.24     1.88   BROKEN
+stores 5% emptier than shown              3.06       6.40     124.8 |     9.35     30.2 |     0.66     1.28   survives
+battery 20:45 + stores 5% emptier        96.21      94.28     122.2 |     9.35     30.4 |     1.71     3.22   BROKEN
+half packs + stores 10% emptier          98.88      97.96     120.4 |     9.35     30.9 |     3.48     5.06   BROKEN
+half packs + battery 20:45               97.51      98.24     120.9 |     9.35     30.7 |     9.92    12.60   BROKEN
+battery + towers 18:45                   99.55      99.58      44.8 |     9.56     33.7 |    95.44    96.41   BROKEN
+
+typical line, UP, line mode: promise 46.0 kW now, 39.4 with one store held spare | delivered 46.0, 39.4
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   1.67       0.89      46.0 |    24.50    130.2 |     0.26     0.76   survives
+battery trips 18:45                      57.75      15.85      43.2 |    25.48    139.0 |     5.04     6.56   BROKEN
+battery trips 19:00                      57.75      15.85      43.2 |    25.48    138.6 |     5.04     6.56   BROKEN
+battery trips 20:00                      49.78      27.00      44.7 |    24.76    135.7 |     3.83    18.07   weak
+battery trips 20:45                      49.64      25.91      45.7 |    24.76    134.2 |     3.72    16.97   weak
+towers+coolers trip 18:45                64.73      27.86      39.0 |    25.63    140.3 |    21.79    20.83   BROKEN
+towers+coolers trip 20:00                54.90      31.22      43.4 |    24.73    136.2 |     4.03    19.42   BROKEN
+towers+coolers trip 20:45                55.17      34.62      45.4 |    24.73    134.6 |     4.29    22.87   BROKEN
+half the packs taken 19:00                1.77       1.29      45.9 |    24.50    130.3 |     0.57     1.17   survives
+stores 10% emptier than shown             2.72       9.79      45.9 |    24.50    131.7 |     1.57     9.39   survives
+stores 5% emptier than shown              2.05       3.71      45.9 |    24.50    130.9 |     0.86     3.48   survives
+battery 20:45 + stores 5% emptier        50.33      33.24      45.7 |    24.76    134.7 |     4.43    24.40   BROKEN
+half packs + stores 10% emptier           2.94      11.36      45.9 |    24.50    131.9 |     1.85    10.99   survives
+half packs + battery 20:45               51.33      27.61      45.6 |    24.76    134.3 |     5.10    19.58   BROKEN
+battery + towers 18:45                   99.95      99.93       1.4 |    26.48    144.9 |    97.80    97.58   BROKEN
+meter 3 min late                          1.69       0.89      46.0 |    24.78    131.0 |     0.29     0.76   survives
+meter 15 min late                         1.57       0.34      46.0 |    25.45    133.0 |     0.18     0.21   survives
+meter frozen from 19:00                   1.55       0.07      46.0 |    26.20    137.5 |     0.16     0.00   survives
+meter drifts to +5 kW                     1.66       0.82      46.0 |    24.50    130.2 |     0.25     0.76   survives
+meter drifts to -5 kW                     1.67       0.89      46.0 |    24.50    130.2 |     0.26     0.76   survives
+meter drifts to +20 kW                    1.66       0.82      46.0 |    24.22    130.1 |     0.25     0.76   survives
+meter drifts to -20 kW                    1.69       1.15      46.0 |    24.57    130.2 |     0.29     1.03   survives
+meter 15 min late + half packs            1.69       0.74      45.9 |    25.45    133.1 |     0.49     0.61   survives
+
+typical line, UP, shortage mode: promise 94.7 kW now, 42.9 with one store held spare | delivered 93.8, 42.9
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   2.71       2.45      93.8 |    26.11    139.7 |     0.28     0.33   survives
+battery trips 18:45                      97.81      97.41      51.8 |    26.27    143.0 |     5.49     5.67   BROKEN
+battery trips 19:00                      97.81      97.41      51.8 |    26.27    143.0 |     5.49     5.67   BROKEN
+battery trips 20:00                      97.81      97.41      73.1 |    26.18    141.3 |     2.03     1.49   BROKEN
+battery trips 20:45                      97.81      97.41      88.7 |    26.18    140.1 |     2.03     1.49   BROKEN
+towers+coolers trip 18:45                97.41      97.53      44.7 |    26.27    143.5 |    25.77    28.44   BROKEN
+towers+coolers trip 20:00                97.41      97.53      69.5 |    26.18    141.5 |     3.24     4.57   BROKEN
+towers+coolers trip 20:45                97.41      97.53      87.9 |    26.18    140.2 |     2.29     2.68   BROKEN
+half the packs taken 19:00                2.71       2.45      93.8 |    26.12    139.7 |     0.58     0.47   survives
+stores 10% emptier than shown           100.00     100.00      85.7 |    26.18    140.4 |     1.99     1.95   BROKEN
+stores 5% emptier than shown             99.15      99.47      90.4 |    26.16    140.0 |     1.09     0.81   BROKEN
+battery 20:45 + stores 5% emptier        99.68      99.73      86.6 |    26.18    140.3 |     2.12     1.75   BROKEN
+half packs + stores 10% emptier         100.00     100.00      84.8 |    26.18    140.5 |     2.28     1.88   BROKEN
+half packs + battery 20:45               97.81      97.41      88.6 |    26.18    140.1 |     3.24     2.49   BROKEN
+battery + towers 18:45                  100.00     100.00       1.4 |    26.48    147.0 |    97.85    97.65   BROKEN
+
+typical line, BD, line mode: promise 48.9 kW now, 40.8 with one store held spare | delivered 48.8, 40.8
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   1.94       3.60      48.8 |     7.71     32.7 |     0.37     2.72   survives
+battery trips 18:45                      69.37      35.47      46.0 |     9.08     36.5 |     4.95    11.43   BROKEN
+battery trips 19:00                      69.36      35.32      46.0 |     8.88     36.2 |     4.93    11.06   BROKEN
+battery trips 20:00                      57.74      36.73      47.5 |     8.40     35.1 |     2.85    13.67   BROKEN
+battery trips 20:45                      58.08      44.65      48.5 |     8.24     34.3 |     3.19    21.18   BROKEN
+towers+coolers trip 18:45                76.99      44.63      40.5 |     9.12     37.0 |    20.61    32.48   BROKEN
+towers+coolers trip 20:00                65.04      46.66      46.1 |     8.45     35.3 |     3.05    19.83   BROKEN
+towers+coolers trip 20:45                65.02      47.72      48.2 |     8.27     34.5 |     3.04    21.70   BROKEN
+half the packs taken 19:00                2.03       3.90      48.8 |     7.72     32.8 |     0.64     3.10   survives
+stores 10% emptier than shown             3.35      24.95      48.7 |     7.82     33.5 |     2.16    24.04   survives
+stores 5% emptier than shown              3.18      23.35      48.8 |     7.76     33.1 |     1.90    22.39   survives
+battery 20:45 + stores 5% emptier        58.31      48.21      48.5 |     8.24     34.6 |     3.45    25.25   BROKEN
+half packs + stores 10% emptier           3.45      25.19      48.7 |     7.82     33.6 |     2.33    24.61   survives
+half packs + battery 20:45               60.22      46.64      48.4 |     8.24     34.4 |     4.35    21.72   BROKEN
+battery + towers 18:45                   99.95     100.00       1.4 |     9.83     40.0 |    97.76    98.87   BROKEN
+
+typical line, BD, shortage mode: promise 94.4 kW now, 42.6 with one store held spare | delivered 93.6, 42.6
+                                       missed %  stressed %   kW kept | over limit %  kWh | spare rule: missed %, stressed %
+nothing                                   2.45       2.44      93.6 |    10.31     37.6 |     0.38     0.43   survives
+battery trips 18:45                      97.69      98.60      51.7 |    10.45     39.3 |     5.04     7.16   BROKEN
+battery trips 19:00                      97.69      98.60      51.7 |    10.45     39.3 |     5.04     7.16   BROKEN
+battery trips 20:00                      97.69      98.60      72.9 |    10.44     38.5 |     2.03     3.08   BROKEN
+battery trips 20:45                      97.69      98.60      88.5 |    10.31     37.8 |     2.03     3.08   BROKEN
+towers+coolers trip 18:45                97.59      97.17      44.6 |    10.45     39.5 |    21.96    22.61   BROKEN
+towers+coolers trip 20:00                97.59      97.17      69.0 |    10.44     38.6 |    25.14    24.92   BROKEN
+towers+coolers trip 20:45                97.59      97.17      87.4 |    10.31     37.8 |    25.72    25.15   BROKEN
+half the packs taken 19:00                2.45       2.44      93.6 |    10.31     37.6 |     0.92     0.92   survives
+stores 10% emptier than shown           100.00     100.00      85.4 |    10.31     38.0 |     2.31     2.37   BROKEN
+stores 5% emptier than shown            100.00     100.00      89.9 |    10.31     37.7 |     2.17     2.16   BROKEN
+battery 20:45 + stores 5% emptier       100.00     100.00      86.3 |    10.31     37.9 |    78.45    79.60   BROKEN
+half packs + stores 10% emptier         100.00     100.00      84.5 |    10.31     38.0 |     2.35     2.39   BROKEN
+half packs + battery 20:45               97.69      98.60      88.3 |    10.31     37.8 |     3.22     3.31   BROKEN
+battery + towers 18:45                  100.00     100.00       1.4 |    10.65     41.6 |    97.81    98.90   BROKEN

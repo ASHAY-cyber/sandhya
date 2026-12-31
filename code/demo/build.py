@@ -1,0 +1,4 @@
+"""python3 -B build.py   Puts the saved evenings into screen.html and writes demo.html, one file that works offline."""
+import json;from pathlib import Path
+D=Path(__file__).resolve().parent;e=json.loads((D/'data/evenings.json').read_text());s=(D/'screen.html').read_text();g=json.loads((D/'data/results.json').read_text());n=json.loads((D/'data/season.json').read_text());r=json.loads((D/'data/group.json').read_text());assert s.count('/*DATA*/[]')==1 and s.count('/*SEASON*/{}')==1==s.count('/*RESULTS*/{}')==s.count('/*GROUP*/{}')
+(D/'demo.html').write_text(s.replace('/*GROUP*/{}',json.dumps(r,separators=(',',':'))).replace('/*DATA*/[]',json.dumps(e,separators=(',',':'))).replace('/*RESULTS*/{}',json.dumps(g)).replace('/*SEASON*/{}',json.dumps(n,separators=(',',':'))));print('demo.html',(D/'demo.html').stat().st_size,'bytes')

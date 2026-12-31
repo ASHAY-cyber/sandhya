@@ -1,0 +1,38 @@
+(i) REAL early need of 20 kW or more, averaged over 18:00 to 19:00. The warning: the 17:45 forecast for that hour, net, is above a cut-off (kW over the limit).
+Cut-off chosen on earlier dates: the most hits with false alarms on at most 5% of the other evenings
+  UP earlier  cut-off  -540 kW: catches  45.5% of early needs (12 line-evenings), false alarms 3.35%
+  UP later    cut-off  -540 kW: catches  66.4% of early needs (19 line-evenings), false alarms 3.47%
+  BD earlier  cut-off  -200 kW: catches  98.2% of early needs (72 line-evenings), false alarms 4.58%
+  BD later    cut-off  -200 kW: catches  99.3% of early needs (61 line-evenings), false alarms 4.00%
+
+Using that warning on real later evenings: smaller promise when warned, today's rule otherwise
+  full kit UP all: folder 22: 115.30 kW, missed 4.12% | today: 116.05 kW, missed 2.08% | with warning: 115.70 kW, missed 2.08%
+              stressed: folder 22: 85.93 kW, missed 22.02% | today: 89.68 kW, missed 0.14% | with warning: 88.18 kW, missed 0.14%
+  full kit BD all: folder 22: 120.28 kW, missed 2.71% | today: 120.69 kW, missed 2.23% | with warning: 120.04 kW, missed 2.16%
+              stressed: folder 22: 95.30 kW, missed 12.65% | today: 98.65 kW, missed 3.70% | with warning: 90.83 kW, missed 2.75%
+  typical line UP all: folder 22: 46.02 kW, missed 2.92% | today: 45.97 kW, missed 1.67% | with warning: 45.96 kW, missed 1.65%
+                  stressed: folder 22: 25.31 kW, missed 15.52% | today: 31.17 kW, missed 0.89% | with warning: 31.15 kW, missed 0.82%
+  typical line BD all: folder 22: 49.33 kW, missed 2.50% | today: 48.80 kW, missed 1.94% | with warning: 48.79 kW, missed 1.93%
+                  stressed: folder 22: 33.17 kW, missed 16.80% | today: 37.24 kW, missed 3.60% | with warning: 37.23 kW, missed 3.57%
+
+(ii) An outside warning before 17:45 with hit rate s and false alarms f, when invented surges come on a share p of evenings. Figures from part1.txt.
+  full kit UP: smallest hit rate s that keeps misses under 5% and power no lower than folder 22 on the same evenings
+     surges on 2% of evenings | f 0%: 0% | f 2%: none | f 5%: none | f 10%: none
+     surges on 5% of evenings | f 0%: 30% | f 2%: none | f 5%: none | f 10%: none
+     surges on 10% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+     surges on 20% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+  full kit BD: smallest hit rate s that keeps misses under 5% and power no lower than folder 22 on the same evenings
+     surges on 2% of evenings | f 0%: 0% | f 2%: none | f 5%: none | f 10%: none
+     surges on 5% of evenings | f 0%: 40% | f 2%: none | f 5%: none | f 10%: none
+     surges on 10% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+     surges on 20% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+  typical line UP: smallest hit rate s that keeps misses under 5% and power no lower than folder 22 on the same evenings
+     surges on 2% of evenings | f 0%: 0% | f 2%: none | f 5%: none | f 10%: none
+     surges on 5% of evenings | f 0%: 0% | f 2%: none | f 5%: none | f 10%: none
+     surges on 10% of evenings | f 0%: 55% | f 2%: none | f 5%: none | f 10%: none
+     surges on 20% of evenings | f 0%: 80% | f 2%: none | f 5%: none | f 10%: none
+  typical line BD: smallest hit rate s that keeps misses under 5% and power no lower than folder 22 on the same evenings
+     surges on 2% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+     surges on 5% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+     surges on 10% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none
+     surges on 20% of evenings | f 0%: none | f 2%: none | f 5%: none | f 10%: none

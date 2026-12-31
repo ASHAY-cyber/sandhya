@@ -1,0 +1,2 @@
+typical 2020-05-01 sum 3017.58 promise 2797.58 known out 1 surprise stops before 21:00 2 lowest 3004.9 every battery out 1687.6
+full 2020-05-01 sum 4079.75 promise 3858.15 known out 1 surprise stops before 21:00 2 lowest 5204.0 every battery out 3887.2

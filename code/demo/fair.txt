@@ -1,0 +1,82 @@
+MAIN, a quarter of the usual load, tank-filling pumps at average use, 22 kW
+typical line                                   help 114 kW | 29.3 to 25.6 dark hours (12% less)
+full kit                                       help 177 kW | 29.3 to 23.9 dark hours (18% less)
+typical line, no battery                       help  71 kW | 29.3 to 26.9 dark hours (8% less)
+step 1, pump timers                            help  20 kW | 29.3 to 28.7 dark hours (2% less)
+step 2, no battery                             help 137 kW | 29.3 to 25.4 dark hours (13% less)
+low end                                        help  81 kW | 29.3 to 26.6 dark hours (9% less)
+high end                                       help 209 kW | 29.3 to 22.8 dark hours (22% less)
+no pumps in the evening, typical line          help  94 kW | 29.3 to 26.2 dark hours (10% less)
+no pumps in the evening, full kit              help 157 kW | 29.3 to 24.6 dark hours (16% less)
+
+TANK-FILLING PUMPS AT FULL RATED POWER, 41 kW
+typical line, rated                            help 130 kW | 29.3 to 25.0 dark hours (15% less)
+full kit, rated                                help 194 kW | 29.3 to 23.3 dark hours (20% less)
+pump timers, rated                             help  36 kW | 29.3 to 28.1 dark hours (4% less)
+full kit, rated, paused charging counted       help 215 kW | 29.3 to 22.8 dark hours (22% less)
+
+IF EVERY PUMP COULD REST, 34 kW (our figure until 31 December)
+typical line, all pumps                        help 124 kW | 29.3 to 25.2 dark hours (14% less)
+full kit, all pumps                            help 188 kW | 29.3 to 23.5 dark hours (20% less)
+pump timers, all pumps                         help  30 kW | 29.3 to 28.3 dark hours (3% less)
+pump timers, all pumps, rated                  help  55 kW | 29.3 to 27.4 dark hours (6% less)
+
+PLAIN SCHEDULE, NO AI
+typical line, plain                            help 113 kW | 29.3 to 25.6 dark hours (12% less)
+full kit without packs, plain                  help 136 kW | 29.3 to 24.7 dark hours (16% less)
+
+DEPTH
+typical line, 6% must go                       help 114 kW | 8.0 to 3.2 dark hours (60% less)
+full kit, 6% must go                           help 177 kW | 8.0 to 2.9 dark hours (64% less)
+typical line, 10% must go                      help 114 kW | 12.6 to 7.9 dark hours (38% less)
+full kit, 10% must go                          help 177 kW | 12.6 to 6.6 dark hours (48% less)
+typical line, 15% must go                      help 114 kW | 18.1 to 13.9 dark hours (23% less)
+full kit, 15% must go                          help 177 kW | 18.1 to 12.1 dark hours (33% less)
+typical line, 35% must go                      help 114 kW | 40.2 to 37.1 dark hours (8% less)
+full kit, 35% must go                          help 177 kW | 40.2 to 35.9 dark hours (11% less)
+typical line, 50% must go                      help 114 kW | 56.8 to 54.6 dark hours (4% less)
+full kit, 50% must go                          help 177 kW | 56.8 to 53.6 dark hours (6% less)
+
+LINES THAT JOIN
+1 of 32 lines, typical                         help 114 kW | 29.3 to 29.2 dark hours (0% less)
+1 of 32 lines, full                            help 177 kW | 29.3 to 29.1 dark hours (1% less)
+8 of 32 lines, typical                         help 114 kW | 29.3 to 28.4 dark hours (3% less)
+8 of 32 lines, full                            help 177 kW | 29.3 to 27.9 dark hours (5% less)
+16 of 32 lines, typical                        help 114 kW | 29.3 to 27.4 dark hours (6% less)
+16 of 32 lines, full                           help 177 kW | 29.3 to 26.6 dark hours (9% less)
+
+START OF THE SHORTAGE, machines act 19:00 to 21:00 as before
+typical line from 18:30                        help 114 kW | 30.3 to 28.3 dark hours (7% less)
+full kit from 18:30                            help 177 kW | 30.3 to 27.5 dark hours (9% less)
+typical line from 19:30                        help 114 kW | 28.1 to 25.8 dark hours (8% less)
+full kit from 19:30                            help 177 kW | 28.1 to 25.0 dark hours (11% less)
+typical line from 20:00                        help 114 kW | 26.7 to 25.0 dark hours (7% less)
+full kit from 20:00                            help 177 kW | 26.7 to 24.2 dark hours (10% less)
+
+OTHER DEMAND
+Bangladesh, typical line                       help 115 kW | 25.7 to 22.4 dark hours (13% less)
+Bangladesh, full kit                           help 182 kW | 25.7 to 21.3 dark hours (17% less)
+one fixed scale, typical line                  help 114 kW | 30.1 to 27.4 dark hours (9% less)
+one fixed scale, full kit                      help 175 kW | 30.1 to 26.3 dark hours (13% less)
+
+COST, 60 evenings a year. Battery: the same yearly money, always available, no charging or losses counted
+step 1, pump timers            buy INR 6.0 lakh | INR 1.7 a home a month, 20 a year, 33 for each dark hour avoided | INR 4,906 per kW a year | battery without support 28.3, with 27.6
+step 2, no battery             buy INR 21.2 lakh | INR 12.0 a home a month, 144 a year, 37 for each dark hour avoided | INR 5,054 per kW a year | battery without support 23.1, with 18.1
+step 3, full kit               buy INR 34.5 lakh | INR 18.3 a home a month, 220 a year, 41 for each dark hour avoided | INR 5,944 per kW a year | battery without support 19.7, with 12.4
+typical line, no battery       buy INR 15.1 lakh | INR 7.7 a home a month, 93 a year, 39 for each dark hour avoided | INR 6,271 per kW a year | battery without support 25.2, with 22.0
+typical line                   buy INR 28.4 lakh | INR 14.0 a home a month, 168 a year, 46 for each dark hour avoided | INR 7,101 per kW a year | battery without support 21.8, with 16.3
+pump timers, rated             buy INR 6.0 lakh | INR 1.7 a home a month, 20 a year, 17 for each dark hour avoided | INR 2,690 per kW a year | battery without support 28.3, with 27.6
+pump timers, all pumps         buy INR 6.0 lakh | INR 1.7 a home a month, 20 a year, 21 for each dark hour avoided | INR 3,211 per kW a year | battery without support 28.3, with 27.6
+pump timers, all pumps, rated  buy INR 6.0 lakh | INR 1.7 a home a month, 20 a year, 11 for each dark hour avoided | INR 1,761 per kW a year | battery without support 28.3, with 27.6
+at 6%: step 1, pump timers's money on a battery leaves 7.2 without support, 6.7 with
+at 6%: typical line's money on a battery leaves 0.0 without support, 0.0 with
+at 6%: full kit's money on a battery leaves 0.0 without support, 0.0 with
+at 10%: step 1, pump timers's money on a battery leaves 11.7 without support, 11.0 with
+at 10%: typical line's money on a battery leaves 5.7 without support, 0.0 with
+at 10%: full kit's money on a battery leaves 3.1 without support, 0.0 with
+full kit, 365 evenings: INR 35 a home a month
+typical line, 365 evenings: INR 22 a home a month
+timers with a controller and meters: INR 4 a home, INR 10,745 per kW
+season 1, today: 29.8, average of 150: 29.3
+season 1, typical: 26.2, average of 150: 25.6
+season 1, sandhya: 24.4, average of 150: 23.9

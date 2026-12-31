@@ -1,0 +1,18 @@
+
+full kit, UP
+  shortage           promise  124.2 delivered 155.22 over-limit kWh  126.9 | missed (stressed): exact   2.35 (  1.55) | 5% high   2.50 (  1.94) | 5% of full   2.60 (  2.48) | 10% high   2.78 (  3.56)
+  paced              promise  124.2 delivered 159.96 over-limit kWh  126.6 | missed (stressed): exact   2.33 (  1.55) | 5% high   2.55 (  2.20) | 5% of full   6.11 (  8.18) | 10% high   3.44 (  5.26)
+
+full kit, BD
+  shortage           promise  124.6 delivered 160.40 over-limit kWh   30.1 | missed (stressed): exact   2.21 (  1.24) | 5% high   2.90 (  5.04) | 5% of full  90.27 ( 86.27) | 10% high  72.18 ( 65.05)
+  paced              promise  124.6 delivered 158.07 over-limit kWh   30.1 | missed (stressed): exact   2.18 (  1.24) | 5% high   2.30 (  1.52) | 5% of full   5.58 ( 12.98) | 10% high   6.51 ( 15.63)
+
+typical line, UP
+  shortage           promise   94.3 delivered  94.07 over-limit kWh  139.9 | missed (stressed): exact   2.65 (  2.41) | 5% high  98.88 ( 98.81) | 5% of full  99.91 ( 99.67) | 10% high 100.00 (100.00)
+  paced              promise   83.4 delivered  93.43 over-limit kWh  140.0 | missed (stressed): exact   2.65 (  2.41) | 5% high   2.65 (  2.41) | 5% of full  98.49 ( 98.47) | 10% high 100.00 (100.00)
+
+typical line, BD
+  shortage           promise   94.4 delivered  94.90 over-limit kWh   37.5 | missed (stressed): exact   2.35 (  1.47) | 5% high 100.00 (100.00) | 5% of full 100.00 (100.00) | 10% high 100.00 (100.00)
+  paced              promise   83.4 delivered  93.20 over-limit kWh   37.6 | missed (stressed): exact   2.35 (  1.47) | 5% high   2.36 (  1.50) | 5% of full  98.39 ( 98.17) | 10% high 100.00 (100.00)
+
+worst missed with gauges 5% high 2.65% (mark under 5) | change in delivered power -1.79% to +3.05% (mark: no more than 0.5% lower)

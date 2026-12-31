@@ -1,0 +1,68 @@
+
+full kit, UP, line mode
+  m 1    promise  118.1 credited  117.8 delivered 121.72 over 19.170%  175.4 kWh | missed (stressed): exact  2.15 ( 2.84) | 5% high   2.22 (  3.04) | 10% high   2.53 (  3.98)
+  m 0.97 promise  118.1 credited  117.8 delivered 121.72 over 19.170%  175.4 kWh | missed (stressed): exact  2.15 ( 2.84) | 5% high   2.22 (  3.04) | 10% high   2.53 (  3.98)
+  m 0.95 promise  118.1 credited  117.8 delivered 121.72 over 19.170%  175.4 kWh | missed (stressed): exact  2.15 ( 2.84) | 5% high   2.22 (  3.04) | 10% high   2.53 (  3.98)
+  m 0.93 promise  118.1 credited  117.8 delivered 121.72 over 19.170%  175.4 kWh | missed (stressed): exact  2.15 ( 2.84) | 5% high   2.22 (  3.04) | 10% high   2.53 (  3.98)
+  m 0.9  promise  118.1 credited  117.8 delivered 121.72 over 19.170%  175.4 kWh | missed (stressed): exact  2.15 ( 2.84) | 5% high   2.22 (  3.04) | 10% high   2.53 (  3.98)
+  m 0.85 promise  118.1 credited  117.8 delivered 121.72 over 19.170%  175.4 kWh | missed (stressed): exact  2.15 ( 2.84) | 5% high   2.22 (  3.04) | 10% high   2.53 (  3.98)
+
+full kit, UP, shortage mode
+  m 1    promise  124.6 credited  124.3 delivered 156.14 over 20.381%  184.4 kWh | missed (stressed): exact  2.06 ( 1.50) | 5% high   2.16 (  1.76) | 10% high   2.41 (  2.17)
+  m 0.97 promise  124.6 credited  124.3 delivered 156.14 over 20.381%  184.4 kWh | missed (stressed): exact  2.06 ( 1.50) | 5% high   2.16 (  1.76) | 10% high   2.41 (  2.17)
+  m 0.95 promise  124.6 credited  124.3 delivered 156.14 over 20.381%  184.4 kWh | missed (stressed): exact  2.06 ( 1.50) | 5% high   2.16 (  1.76) | 10% high   2.41 (  2.17)
+  m 0.93 promise  124.6 credited  124.3 delivered 156.14 over 20.381%  184.4 kWh | missed (stressed): exact  2.06 ( 1.50) | 5% high   2.16 (  1.76) | 10% high   2.41 (  2.17)
+  m 0.9  promise  124.6 credited  124.3 delivered 156.14 over 20.381%  184.4 kWh | missed (stressed): exact  2.06 ( 1.50) | 5% high   2.16 (  1.76) | 10% high   2.41 (  2.17)
+  m 0.85 promise  124.6 credited  124.3 delivered 156.14 over 20.381%  184.4 kWh | missed (stressed): exact  2.06 ( 1.50) | 5% high   2.16 (  1.76) | 10% high   2.41 (  2.17)
+
+full kit, BD, line mode
+  m 1    promise  119.7 credited  119.3 delivered 121.31 over 11.608%   68.0 kWh | missed (stressed): exact  2.39 ( 4.10) | 5% high   2.65 (  6.26) | 10% high   4.00 ( 19.27)
+  m 0.97 promise  119.7 credited  119.3 delivered 121.31 over 11.608%   68.0 kWh | missed (stressed): exact  2.39 ( 4.10) | 5% high   2.65 (  6.26) | 10% high   4.00 ( 19.27)
+  m 0.95 promise  119.7 credited  119.3 delivered 121.31 over 11.608%   68.0 kWh | missed (stressed): exact  2.39 ( 4.10) | 5% high   2.65 (  6.26) | 10% high   4.00 ( 19.27)
+  m 0.93 promise  119.7 credited  119.3 delivered 121.31 over 11.608%   68.0 kWh | missed (stressed): exact  2.39 ( 4.10) | 5% high   2.65 (  6.26) | 10% high   4.00 ( 19.27)
+  m 0.9  promise  119.7 credited  119.3 delivered 121.31 over 11.608%   68.0 kWh | missed (stressed): exact  2.39 ( 4.10) | 5% high   2.65 (  6.26) | 10% high   4.00 ( 19.27)
+  m 0.85 promise  119.7 credited  119.3 delivered 121.31 over 11.608%   68.0 kWh | missed (stressed): exact  2.39 ( 4.10) | 5% high   2.65 (  6.26) | 10% high   4.00 ( 19.27)
+
+full kit, BD, shortage mode
+  m 1    promise  124.6 credited  124.2 delivered 160.63 over 16.724%   76.2 kWh | missed (stressed): exact  2.39 ( 2.36) | 5% high   3.10 (  4.97) | 10% high  70.90 ( 58.22)
+  m 0.97 promise  124.6 credited  124.2 delivered 160.63 over 16.724%   76.2 kWh | missed (stressed): exact  2.39 ( 2.36) | 5% high   3.10 (  4.97) | 10% high  70.90 ( 58.22)
+  m 0.95 promise  124.6 credited  124.2 delivered 160.63 over 16.724%   76.2 kWh | missed (stressed): exact  2.39 ( 2.36) | 5% high   3.10 (  4.97) | 10% high  70.90 ( 58.22)
+  m 0.93 promise  124.6 credited  124.2 delivered 160.63 over 16.724%   76.2 kWh | missed (stressed): exact  2.39 ( 2.36) | 5% high   3.10 (  4.97) | 10% high  70.90 ( 58.22)
+  m 0.9  promise  124.6 credited  124.2 delivered 160.63 over 16.724%   76.2 kWh | missed (stressed): exact  2.39 ( 2.36) | 5% high   3.10 (  4.97) | 10% high  70.90 ( 58.22)
+  m 0.85 promise  124.6 credited  124.2 delivered 160.63 over 16.724%   76.2 kWh | missed (stressed): exact  2.39 ( 2.36) | 5% high   3.10 (  4.97) | 10% high  70.90 ( 58.22)
+
+typical line, UP, line mode
+  m 1    promise   46.1 credited   46.0 delivered  49.82 over 21.116%  195.8 kWh | missed (stressed): exact  1.43 ( 0.99) | 5% high   1.65 (  1.72) | 10% high   3.11 (  8.52)
+  m 0.97 promise   46.1 credited   46.0 delivered  49.82 over 21.116%  195.8 kWh | missed (stressed): exact  1.43 ( 0.99) | 5% high   1.65 (  1.72) | 10% high   3.11 (  8.52)
+  m 0.95 promise   46.1 credited   46.0 delivered  49.82 over 21.116%  195.8 kWh | missed (stressed): exact  1.43 ( 0.99) | 5% high   1.65 (  1.72) | 10% high   3.11 (  8.52)
+  m 0.93 promise   46.1 credited   46.0 delivered  49.82 over 21.116%  195.8 kWh | missed (stressed): exact  1.43 ( 0.99) | 5% high   1.65 (  1.72) | 10% high   3.11 (  8.52)
+  m 0.9  promise   46.1 credited   46.0 delivered  49.82 over 21.116%  195.8 kWh | missed (stressed): exact  1.43 ( 0.99) | 5% high   1.65 (  1.72) | 10% high   3.11 (  8.52)
+  m 0.85 promise   46.1 credited   46.0 delivered  49.82 over 21.116%  195.8 kWh | missed (stressed): exact  1.43 ( 0.99) | 5% high   1.65 (  1.72) | 10% high   3.11 (  8.52)
+
+typical line, UP, shortage mode
+  m 1    promise   94.5 credited   93.8 delivered  94.30 over 21.726%  202.7 kWh | missed (stressed): exact  2.34 ( 1.76) | 5% high  98.94 ( 99.11) | 10% high  99.95 (100.00)
+  m 0.97 promise   92.9 credited   92.2 delivered  93.34 over 21.726%  202.8 kWh | missed (stressed): exact  2.34 ( 1.76) | 5% high  98.90 ( 98.96) | 10% high  99.95 (100.00)
+  m 0.95 promise   91.1 credited   90.4 delivered  92.49 over 21.726%  202.9 kWh | missed (stressed): exact  2.34 ( 1.76) | 5% high  94.80 ( 95.79) | 10% high  99.95 (100.00)
+  m 0.93 promise   89.2 credited   88.5 delivered  91.82 over 21.726%  203.0 kWh | missed (stressed): exact  2.34 ( 1.76) | 5% high  25.90 ( 27.45) | 10% high  99.95 (100.00)
+  m 0.9  promise   86.3 credited   85.7 delivered  91.09 over 21.726%  203.1 kWh | missed (stressed): exact  2.34 ( 1.76) | 5% high   2.53 (  1.92) | 10% high  99.91 (100.00)
+  m 0.85 promise   81.6 credited   81.1 delivered  90.44 over 21.726%  203.2 kWh | missed (stressed): exact  2.34 ( 1.76) | 5% high   2.37 (  1.76) | 10% high  25.97 ( 27.55)
+
+typical line, BD, line mode
+  m 1    promise   48.0 credited   47.9 delivered  50.42 over 13.811%   85.9 kWh | missed (stressed): exact  2.05 ( 4.06) | 5% high   4.45 ( 26.78) | 10% high   4.91 ( 30.94)
+  m 0.97 promise   48.0 credited   47.9 delivered  50.42 over 13.811%   85.9 kWh | missed (stressed): exact  2.05 ( 4.06) | 5% high   4.45 ( 26.78) | 10% high   4.91 ( 30.94)
+  m 0.95 promise   48.0 credited   47.9 delivered  50.42 over 13.811%   85.9 kWh | missed (stressed): exact  2.05 ( 4.06) | 5% high   4.45 ( 26.78) | 10% high   4.91 ( 30.94)
+  m 0.93 promise   48.0 credited   47.9 delivered  50.42 over 13.811%   85.9 kWh | missed (stressed): exact  2.05 ( 4.06) | 5% high   4.45 ( 26.78) | 10% high   4.91 ( 30.94)
+  m 0.9  promise   48.0 credited   47.9 delivered  50.42 over 13.811%   85.9 kWh | missed (stressed): exact  2.05 ( 4.06) | 5% high   4.45 ( 26.78) | 10% high   4.91 ( 30.94)
+  m 0.85 promise   48.0 credited   47.9 delivered  50.42 over 13.811%   85.9 kWh | missed (stressed): exact  2.05 ( 4.06) | 5% high   4.45 ( 26.78) | 10% high   4.91 ( 30.94)
+
+typical line, BD, shortage mode
+  m 1    promise   94.5 credited   93.6 delivered  94.89 over 18.093%   93.8 kWh | missed (stressed): exact  2.56 ( 2.65) | 5% high 100.00 (100.00) | 10% high 100.00 (100.00)
+  m 0.97 promise   92.8 credited   92.0 delivered  94.89 over 18.093%   93.8 kWh | missed (stressed): exact  2.56 ( 2.65) | 5% high 100.00 (100.00) | 10% high 100.00 (100.00)
+  m 0.95 promise   91.0 credited   90.2 delivered  94.89 over 18.093%   93.8 kWh | missed (stressed): exact  2.56 ( 2.65) | 5% high 100.00 (100.00) | 10% high 100.00 (100.00)
+  m 0.93 promise   89.1 credited   88.3 delivered  94.89 over 18.093%   93.8 kWh | missed (stressed): exact  2.56 ( 2.65) | 5% high 100.00 (100.00) | 10% high 100.00 (100.00)
+  m 0.9  promise   86.3 credited   85.5 delivered  94.89 over 18.093%   93.8 kWh | missed (stressed): exact  2.56 ( 2.65) | 5% high 100.00 (100.00) | 10% high 100.00 (100.00)
+  m 0.85 promise   81.5 credited   80.9 delivered  94.89 over 18.093%   93.8 kWh | missed (stressed): exact  2.56 ( 2.65) | 5% high  98.35 ( 98.13) | 10% high 100.00 (100.00)
+worst missed % with gauges 5% high, line and shortage {1: 100.0, 0.97: 100.0, 0.95: 100.0, 0.93: 100.0, 0.9: 100.0, 0.85: 98.35}
+worst missed % with gauges 5% high, shortage {1: 100.0, 0.97: 100.0, 0.95: 100.0, 0.93: 100.0, 0.9: 100.0, 0.85: 98.35}
+worst missed % with gauges 5% high, line {1: 4.45, 0.97: 4.45, 0.95: 4.45, 0.93: 4.45, 0.9: 4.45, 0.85: 4.45}
+CHOICE none: no margin meets the mark

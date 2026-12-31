@@ -1,0 +1,10 @@
+ 4 packs,  6 drivers | UP refused all 1.01%, stressed 1.19% (ready at 17:45: 3.8, under 9 on 100.0%) | BD refused all 0.97%, stressed 1.29% (ready at 17:45: 3.8, under 9 on 100.0%) |
+ 6 packs,  9 drivers | UP refused all 0.74%, stressed 1.29% (ready at 17:45: 5.6, under 9 on 100.0%) | BD refused all 0.63%, stressed 0.95% (ready at 17:45: 5.7, under 9 on 100.0%) |
+ 8 packs, 12 drivers | UP refused all 0.50%, stressed 0.58% (ready at 17:45: 7.6, under 9 on 100.0%) | BD refused all 0.52%, stressed 0.86% (ready at 17:45: 7.5, under 9 on 100.0%) |
+10 packs, 15 drivers | UP refused all 0.55%, stressed 0.62% (ready at 17:45: 9.4, under 9 on 11.6%) | BD refused all 0.44%, stressed 0.65% (ready at 17:45: 9.4, under 9 on 10.9%) |
+12 packs, 18 drivers | UP refused all 0.45%, stressed 0.65% (ready at 17:45: 11.3, under 9 on 0.4%) | BD refused all 0.36%, stressed 0.65% (ready at 17:45: 11.3, under 9 on 0.4%) |
+16 packs, 24 drivers | UP refused all 0.34%, stressed 0.42% (ready at 17:45: 15.1, under 9 on 0.0%) | BD refused all 0.29%, stressed 0.55% (ready at 17:45: 15.1, under 9 on 0.0%) |
+20 packs, 30 drivers | UP refused all 0.27%, stressed 0.31% (ready at 17:45: 18.9, under 9 on 0.0%) | BD refused all 0.21%, stressed 0.44% (ready at 17:45: 18.8, under 9 on 0.0%) |
+26 packs, 40 drivers | UP refused all 0.16%, stressed 0.27% (ready at 17:45: 24.5, under 9 on 0.0%) | BD refused all 0.17%, stressed 0.35% (ready at 17:45: 24.4, under 9 on 0.0%) |
+32 packs, 49 drivers | UP refused all 0.12%, stressed 0.22% (ready at 17:45: 30.2, under 9 on 0.0%) | BD refused all 0.12%, stressed 0.30% (ready at 17:45: 30.1, under 9 on 0.0%) |
+42 packs, 64 drivers | UP refused all 0.06%, stressed 0.18% (ready at 17:45: 39.7, under 9 on 0.0%) | BD refused all 0.08%, stressed 0.26% (ready at 17:45: 39.5, under 9 on 0.0%) |

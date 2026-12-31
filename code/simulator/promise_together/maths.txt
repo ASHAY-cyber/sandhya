@@ -1,0 +1,20 @@
+1. ONE MACHINE. Out on 5% of evenings, half of those a surprise, at a random quarter-hour from 18:00 to midnight: it stops before 21:00 on 1.25% of evenings.
+   A line with 2 machines promises all it has, so any stop is a miss: 2.48% (simulated: 2.1 to 2.8%). Better control cannot remove this. Only spare power can.
+
+2. PROMISING TOGETHER. N lines, 2 machines each, equal size. Margin = share of the summed figure that is not promised. K = surprise stops.
+ lines    margin that keeps misses to 1%    the same with one more stop forced    spare machine on each line
+     1                             50.0%                                100.0%                           50%
+     2                             25.0%                                 50.0%                           50%
+     4                             12.5%                                 25.0%                           50%
+     8                             12.5%                                 18.8%                           50%
+    16                              6.2%                                  9.4%                           50%
+    24                              6.2%                                  8.3%                           50%
+    32                              4.7%                                  6.2%                           50%
+    64                              3.9%                                  4.7%                           50%
+   128                              3.1%                                  3.5%                           50%
+   The margin shrinks roughly as 1/N at first, then as 1/sqrt(N) towards the average loss of 1.25%.
+
+3. CAN IT BE 100 TIMES BETTER? Dark hours are 29.3 without Sandhya. A typical line removes 4.1 (14%).
+   Removing all of them is 29.3/4.1 = 7.1 times better. That is the ceiling for any design. 100 times is impossible for dark hours.
+   A quarter of the usual load on one line is 649 kW for two hours, 1297 kWh an evening. A typical line gives 124 kW, 19% of it.
+   Missed promises have no such ceiling: from 98% to under 1% when one machine fails would be about 100 times fewer.

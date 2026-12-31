@@ -1,0 +1,9 @@
+2019-09-01 training city-days 119 predict 168
+2019-12-01 training city-days 287 predict 105
+2020-02-01 training city-days 392 predict 144
+2020-05-01 training city-days 536 predict 668
+f7 rule mean absolute error kW, all slots / 18-19 434.346 401.962
+f7 trees mean absolute error kW, all slots / 18-19 347.107 335.528
+f8 rule mean absolute error kW, all slots / 18-19 445.136 437.201
+f8 trees mean absolute error kW, all slots / 18-19 372.949 365.381
+Passed first evaluated day label perturbation on both cities.
